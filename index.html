@@ -186,10 +186,11 @@ function card(x){
   const pic=x.image?`<img src="${esc(x.image)}" alt="${esc(x.title)}: example result" loading="lazy" decoding="async">`:cover(x);
   let a='';const w=!!x.watch_url;
   if(x.flow_url)a+=`<a class="go" href="${esc(x.flow_url)}" target="_blank" rel="noopener">Open the flow ↗</a>`;
-  if(x.guide_url)a+=x.flow_url?`<a class="rd" href="${esc(x.guide_url)}" target="_blank" rel="noopener">Read the guide ↗</a>`:`<a class="go" href="${esc(x.guide_url)}" target="_blank" rel="noopener">Read the guide ↗</a>`;
+  const GL=x.guide_related?'Related guide ↗':'Read the guide ↗';
+  if(x.guide_url)a+=x.flow_url?`<a class="rd" href="${esc(x.guide_url)}" target="_blank" rel="noopener"${x.guide_related?' title="A guide from the same team on this technique"':''}>${GL}</a>`:`<a class="go" href="${esc(x.guide_url)}" target="_blank" rel="noopener">${GL}</a>`;
   else a+=x.flow_url?'':w?wb(x,'go wb',WL):`<a class="go" href="${esc(x.source.url)}" target="_blank" rel="noopener">See the original ↗</a>`;
   if(w&&(x.flow_url||x.guide_url))a+=wb(x,'wb',WL);
-  if(!x.guide_url)a+=`<span class="soon">Guide coming soon</span>`;
+  if(!x.guide_url&&!x.flow_url)a+=`<span class="soon">Guide coming soon</span>`;
   const also=(x.also||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label.replace('LinkedIn post · ','also: '))}</a>`).join(' · ');
   return `<article class="card"><div class="pic${x.image?'':' g'}">${pic}${w?wb(x,'play','<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 4l15 8-15 8z"/></svg>',` aria-label="Watch the video: ${esc(x.title)}"`):''}<span class="kw">${esc(x.keyword)}</span>${x.generation==='new'?'<span class="new">New models</span>':''}</div>
   <div class="cat">${esc(x.category)} · ${esc(x.output)} <span class="when">· ${when(x)}</span></div><h3>${esc(x.title)}</h3><p>${esc(x.one_liner)}</p>

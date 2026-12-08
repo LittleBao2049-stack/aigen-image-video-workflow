@@ -66,7 +66,7 @@
    "date_kind": "post",
    "generation": "new",
    "flow_url": null,
-   "guide_url": null,
+   "guide_url": "https://claude.ai/artifact/G73nzg7rgTss6GAyzaZGBg?sk=efcpjuB7nkGGvrz92UqOnA",
    "source": {
     "label": "LinkedIn post · Ferdinand Terme",
     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7524087028079284224/"
@@ -77,6 +77,7 @@
    "codes": [
     "F4"
    ],
+   "guide_related": false,
    "type": "Agent / skill",
    "watch_url": null
   },
@@ -91,8 +92,8 @@
    "date": "2026-11-04",
    "date_kind": "post",
    "generation": "new",
-   "flow_url": null,
-   "guide_url": null,
+   "flow_url": "https://api.pletor.ai/s/c653e7ba-fe17-42c2-ade3-115f3f254844",
+   "guide_url": "https://pletor-ai.notion.site/Lifestyle-furniture-videos-310c9eaadd0d80d9baf2e50af29870d5",
    "source": {
     "label": "LinkedIn post · Ferdinand Terme",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7523729077841752064/"
@@ -103,6 +104,7 @@
    "codes": [
     "F5"
    ],
+   "guide_related": true,
    "type": "Video",
    "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7523729077841752064?compact=1"
   },
@@ -118,7 +120,7 @@
    "date_kind": "post",
    "generation": "new",
    "flow_url": null,
-   "guide_url": "https://leads.sh/l/du6bmxv8bawf/lucy-long-marret",
+   "guide_url": "https://claude.ai/artifact/S3UtveMUodFerDNwsxz88k?sk=Zx9pAQEsJ9jtOuq_ANzUyg",
    "source": {
     "label": "LinkedIn post · Raphaël Guilhem",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7523675494530252801/"
@@ -129,6 +131,7 @@
    "codes": [
     "R3"
    ],
+   "guide_related": false,
    "type": "Agent / skill",
    "watch_url": null
   },
@@ -238,7 +241,7 @@
    "date": "2026-10-22",
    "date_kind": "post",
    "generation": "new",
-   "flow_url": null,
+   "flow_url": "https://api.pletor.ai/s/d1b832bc-c7bb-457e-8f5f-2c9ef20c0f84",
    "guide_url": "https://pletor-ai.notion.site/fashion-mcp-for-creative-workflows-",
    "source": {
     "label": "LinkedIn post · Ferdinand Terme",
@@ -264,8 +267,8 @@
    "date": "2026-10-22",
    "date_kind": "post",
    "generation": "new",
-   "flow_url": null,
-   "guide_url": null,
+   "flow_url": "https://api.pletor.ai/s/c653e7ba-fe17-42c2-ade3-115f3f254844",
+   "guide_url": "https://pletor-ai.notion.site/Lifestyle-furniture-videos-310c9eaadd0d80d9baf2e50af29870d5",
    "source": {
     "label": "LinkedIn post · Raphaël Guilhem",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7519009212652429313/"
@@ -276,6 +279,7 @@
    "codes": [
     "R7"
    ],
+   "guide_related": true,
    "type": "Video",
    "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7519009212652429313?compact=1"
   },
@@ -290,8 +294,8 @@
    "date": "2026-10-21",
    "date_kind": "post",
    "generation": "new",
-   "flow_url": null,
-   "guide_url": null,
+   "flow_url": "https://api.pletor.ai/s/d1b832bc-c7bb-457e-8f5f-2c9ef20c0f84",
+   "guide_url": "https://pletor-ai.notion.site/fashion-mcp-for-creative-workflows-",
    "source": {
     "label": "LinkedIn post · Raphaël Guilhem",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7518597981751803904/"
@@ -308,6 +312,7 @@
     "R8",
     "F10"
    ],
+   "guide_related": true,
    "type": "Guide & resources",
    "watch_url": null
   },
@@ -349,7 +354,7 @@
    "date_kind": "post",
    "generation": "new",
    "flow_url": null,
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Claude-Code-x-Pletor-Meta-Ads-Machine-334c9eaadd0d80df919fd72535f900a5",
    "source": {
     "label": "LinkedIn post · Raphaël Guilhem",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7516085248233848832/"
@@ -366,6 +371,7 @@
     "R10",
     "F15"
    ],
+   "guide_related": true,
    "type": "Static ad",
    "watch_url": null
   },
@@ -381,7 +387,7 @@
    "date_kind": "post",
    "generation": "new",
    "flow_url": null,
-   "guide_url": null,
+   "guide_url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026",
    "source": {
     "label": "LinkedIn post · Raphaël Guilhem",
     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7515689786322518017/"
@@ -398,6 +404,7 @@
     "R11",
     "R9"
    ],
+   "guide_related": true,
    "type": "Guide & resources",
    "watch_url": null
   },
@@ -438,7 +445,7 @@
    "date": "2026-10-06",
    "date_kind": "post",
    "generation": "new",
-   "flow_url": null,
+   "flow_url": "https://api.pletor.ai/s/89cb8384-cc28-447f-8a3e-7f28d88fa7af",
    "guide_url": "https://pletor-ai.notion.site/Pletor-fashion-brain-camera-moves-3f1c9eaadd0d80498970c7a4fbf6851a",
    "source": {
     "label": "LinkedIn post · Ferdinand Terme",
@@ -470,8 +477,8 @@
    "date": "2026-09-30",
    "date_kind": "post",
    "generation": "new",
-   "flow_url": null,
-   "guide_url": null,
+   "flow_url": "https://api.pletor.ai/s/89cb8384-cc28-447f-8a3e-7f28d88fa7af",
+   "guide_url": "https://pletor-ai.notion.site/Pletor-fashion-brain-camera-moves-3f1c9eaadd0d80498970c7a4fbf6851a",
    "source": {
     "label": "LinkedIn post · Raphaël Guilhem",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7511008191128842240/"
@@ -482,6 +489,7 @@
    "codes": [
     "R15"
    ],
+   "guide_related": true,
    "type": "Guide & resources",
    "watch_url": null
   },
@@ -496,8 +504,8 @@
    "date": "2026-09-29",
    "date_kind": "post",
    "generation": "new",
-   "flow_url": null,
-   "guide_url": null,
+   "flow_url": "https://api.pletor.ai/s/19f9f4a4-06ed-414d-8db0-42983e5ba789",
+   "guide_url": "https://pletor-ai.notion.site/one-camera-every-video-angle",
    "source": {
     "label": "LinkedIn post · Raphaël Guilhem",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7510618076111847424/"
@@ -508,6 +516,7 @@
    "codes": [
     "R16"
    ],
+   "guide_related": true,
    "type": "Guide & resources",
    "watch_url": null
   },
@@ -523,7 +532,7 @@
    "date_kind": "post",
    "generation": "new",
    "flow_url": null,
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Teach-fashion-poses-to-AI-3b4c9eaadd0d80b8af26c6c43b8e86f0",
    "source": {
     "label": "LinkedIn post · Raphaël Guilhem",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7510292274606530562/"
@@ -534,6 +543,7 @@
    "codes": [
     "R17"
    ],
+   "guide_related": true,
    "type": "Guide & resources",
    "watch_url": null
   },
@@ -549,7 +559,7 @@
    "date_kind": "post",
    "generation": "new",
    "flow_url": null,
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Claude-skills-Pletor-MCP-Meta-self-improving-ads-36dc9eaadd0d80a2b4ebf6c5d5b8df5a",
    "source": {
     "label": "LinkedIn post · Ferdinand Terme",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7508857953060384770/"
@@ -566,6 +576,7 @@
     "F16",
     "F17"
    ],
+   "guide_related": true,
    "type": "Agent / skill",
    "watch_url": null
   },
@@ -580,8 +591,8 @@
    "date": "2026-09-23",
    "date_kind": "post",
    "generation": "new",
-   "flow_url": null,
-   "guide_url": null,
+   "flow_url": "https://api.pletor.ai/s/1a9a2215-81ca-42cc-bca9-46a8b13f9995",
+   "guide_url": "https://pletor-ai.notion.site/Astra-GPT-Image-2-5-Self-improving-Meta-Ads-3dbc9eaadd0d80688480c7dac6e17147",
    "source": {
     "label": "LinkedIn post · Raphaël Guilhem",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7508506344052854784/"
@@ -592,6 +603,7 @@
    "codes": [
     "R18"
    ],
+   "guide_related": true,
    "type": "Guide & resources",
    "watch_url": null
   },
@@ -607,7 +619,7 @@
    "date_kind": "post",
    "generation": "new",
    "flow_url": null,
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Animate-Static-ads-with-Seedance-2-357c9eaadd0d80f49658cdf223714a39",
    "source": {
     "label": "LinkedIn post · Ferdinand Terme",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7506652751121084417/"
@@ -618,6 +630,7 @@
    "codes": [
     "F19"
    ],
+   "guide_related": true,
    "type": "Video",
    "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7506652751121084417?compact=1"
   },
@@ -684,7 +697,7 @@
    "date": "2026-09-09",
    "date_kind": "post",
    "generation": "new",
-   "flow_url": null,
+   "flow_url": "https://api.pletor.ai/s/1a9a2215-81ca-42cc-bca9-46a8b13f9995",
    "guide_url": "https://pletor-ai.notion.site/Astra-GPT-Image-2-5-Self-improving-Meta-Ads-3dbc9eaadd0d80688480c7dac6e17147",
    "source": {
     "label": "LinkedIn post · Ferdinand Terme",
@@ -711,7 +724,7 @@
    "date_kind": "post",
    "generation": "new",
    "flow_url": null,
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Animate-static-ads-3abc9eaadd0d80e3bc7ed1f80b9bd7c3",
    "source": {
     "label": "LinkedIn post · Raphaël Guilhem",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7503073550153482240/"
@@ -722,6 +735,7 @@
    "codes": [
     "R21"
    ],
+   "guide_related": true,
    "type": "Video",
    "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7503073550153482240?compact=1"
   },
@@ -795,7 +809,7 @@
    "date_kind": "post",
    "generation": "new",
    "flow_url": null,
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/15-Claude-Code-skills-for-creativity-And-free-bonus-343c9eaadd0d808ab382cd00852a6c74",
    "source": {
     "label": "LinkedIn post · Raphaël Guilhem",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7500473776694919170/"
@@ -806,6 +820,7 @@
    "codes": [
     "R23"
    ],
+   "guide_related": true,
    "type": "Agent / skill",
    "watch_url": null
   },
@@ -821,7 +836,7 @@
    "date_kind": "post",
    "generation": "new",
    "flow_url": null,
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/TV-Commercials-with-Seedance-2-5-3c9c9eaadd0d80e09c2ace5fc7bf1fc2",
    "source": {
     "label": "LinkedIn post · Ferdinand Terme",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7498709815842701312/"
@@ -832,6 +847,7 @@
    "codes": [
     "F24"
    ],
+   "guide_related": true,
    "type": "Video",
    "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7498709815842701312?compact=1"
   },
@@ -846,7 +862,7 @@
    "date": "2026-08-27",
    "date_kind": "post",
    "generation": "new",
-   "flow_url": null,
+   "flow_url": "https://api.pletor.ai/s/2f9428cf-0aa5-4f47-8f04-54f724231dd0",
    "guide_url": "https://pletor-ai.notion.site/Vox-style-animations-to-boost-your-brand-storytelling-3a5c9eaadd0d806d9e3ce1ab77691089",
    "source": {
     "label": "LinkedIn post · Raphaël Guilhem",
@@ -905,7 +921,7 @@
    "date_kind": "post",
    "generation": "new",
    "flow_url": null,
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Seedance-2-x-UGC-3-343c9eaadd0d80ffb335d64d0088fc41",
    "source": {
     "label": "LinkedIn post · Raphaël Guilhem",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7497951421796110336/"
@@ -916,6 +932,7 @@
    "codes": [
     "R26"
    ],
+   "guide_related": true,
    "type": "Video",
    "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7497951421796110336?compact=1"
   },
@@ -931,7 +948,7 @@
    "date_kind": "post",
    "generation": "new",
    "flow_url": null,
-   "guide_url": null,
+   "guide_url": "https://leads.sh/l/kay6c3nnx6cb/lucy-long-marret",
    "source": {
     "label": "LinkedIn post · Ferdinand Terme",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7496170607286456320/"
@@ -942,6 +959,7 @@
    "codes": [
     "F26"
    ],
+   "guide_related": true,
    "type": "Guide & resources",
    "watch_url": null
   },
@@ -957,7 +975,7 @@
    "date_kind": "post",
    "generation": "new",
    "flow_url": null,
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Teach-fashion-poses-to-AI-3b4c9eaadd0d80b8af26c6c43b8e86f0",
    "source": {
     "label": "LinkedIn post · Raphaël Guilhem",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7496147727458832385/"
@@ -974,6 +992,7 @@
     "R27",
     "R25"
    ],
+   "guide_related": true,
    "type": "Photo",
    "watch_url": null
   },
@@ -988,8 +1007,8 @@
    "date": "2026-08-18",
    "date_kind": "post",
    "generation": "new",
-   "flow_url": null,
-   "guide_url": null,
+   "flow_url": "https://api.pletor.ai/s/4d2830df-14c1-4262-b364-7b71226d4c5f",
+   "guide_url": "https://pletor-ai.notion.site/Animate-Static-ads-with-Seedance-2-357c9eaadd0d80f49658cdf223714a39",
    "source": {
     "label": "LinkedIn post · Raphaël Guilhem",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7495411118597767168/"
@@ -1000,6 +1019,7 @@
    "codes": [
     "R28"
    ],
+   "guide_related": true,
    "type": "Video",
    "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7495411118597767168?compact=1"
   },
@@ -1041,7 +1061,7 @@
    "date_kind": "post",
    "generation": "old",
    "flow_url": null,
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Animate-static-ads-3abc9eaadd0d80e3bc7ed1f80b9bd7c3",
    "source": {
     "label": "LinkedIn post · Raphaël Guilhem",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485634191582400512/"
@@ -1052,6 +1072,7 @@
    "codes": [
     "R29"
    ],
+   "guide_related": true,
    "type": "Agent / skill",
    "watch_url": null
   },
@@ -1099,7 +1120,7 @@
    "date_kind": "post",
    "generation": "old",
    "flow_url": null,
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Animate-static-ads-3abc9eaadd0d80e3bc7ed1f80b9bd7c3",
    "source": {
     "label": "LinkedIn post · Leo De Matos（创作者）",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7483916067816386560/"
@@ -1110,6 +1131,7 @@
    "codes": [
     "R30"
    ],
+   "guide_related": true,
    "type": "Agent / skill",
    "watch_url": null
   },
@@ -1124,8 +1146,8 @@
    "date": "2026-07-15",
    "date_kind": "post",
    "generation": "old",
-   "flow_url": null,
-   "guide_url": null,
+   "flow_url": "https://api.pletor.ai/s/2f9428cf-0aa5-4f47-8f04-54f724231dd0",
+   "guide_url": "https://pletor-ai.notion.site/Vox-style-animations-to-boost-your-brand-storytelling-3a5c9eaadd0d806d9e3ce1ab77691089",
    "source": {
     "label": "LinkedIn post · Raphaël Guilhem",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7483071451001081856/"
@@ -1136,6 +1158,7 @@
    "codes": [
     "R32"
    ],
+   "guide_related": true,
    "type": "Video",
    "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7483071451001081856?compact=1"
   },
@@ -1150,8 +1173,8 @@
    "date": "2026-07-08",
    "date_kind": "post",
    "generation": "old",
-   "flow_url": null,
-   "guide_url": null,
+   "flow_url": "https://app.pletor.ai/flow/7a86ad5f-b77d-4b79-a354-5eaaf417d18a",
+   "guide_url": "https://pletor-ai.notion.site/50-fashion-shots-in-one-click-2b8c9eaadd0d80f4b460ee0086e2f6e9",
    "source": {
     "label": "LinkedIn post · Raphaël Guilhem",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7480554883864047616/"
@@ -1162,6 +1185,7 @@
    "codes": [
     "R33"
    ],
+   "guide_related": true,
    "type": "Photo",
    "watch_url": null
   },
@@ -1177,7 +1201,7 @@
    "date_kind": "post",
    "generation": "old",
    "flow_url": null,
-   "guide_url": null,
+   "guide_url": "https://claude.ai/artifact/X7wbQghnjWt74Crk1GrGCU",
    "source": {
     "label": "LinkedIn post · Raphaël Guilhem",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7480178819333619712/"
@@ -1199,6 +1223,7 @@
     "R35",
     "R39"
    ],
+   "guide_related": true,
    "type": "Agent / skill",
    "watch_url": null
   },
@@ -1213,7 +1238,7 @@
    "date": "2026-06-25",
    "date_kind": "post",
    "generation": "old",
-   "flow_url": null,
+   "flow_url": "https://api.pletor.ai/s/8ec27fe2-1365-4f8f-8601-499c28adae15",
    "guide_url": "https://pletor-ai.notion.site/Boost-your-GEO-by-turning-your-blog-posts-into-videos-38ac9eaadd0d80879758fcc65c901885",
    "source": {
     "label": "LinkedIn post · Ferdinand Terme",
@@ -1240,7 +1265,7 @@
    "date_kind": "post",
    "generation": "old",
    "flow_url": null,
-   "guide_url": null,
+   "guide_url": "https://claude.ai/artifact/43mVjuBiCFPqRGxxbRRDxa",
    "source": {
     "label": "LinkedIn post · Raphaël Guilhem",
     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7475117451698065408/"
@@ -1251,6 +1276,7 @@
    "codes": [
     "R36"
    ],
+   "guide_related": true,
    "type": "Guide & resources",
    "watch_url": null
   },
@@ -1292,7 +1318,7 @@
    "date_kind": "post",
    "generation": "old",
    "flow_url": null,
-   "guide_url": null,
+   "guide_url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026",
    "source": {
     "label": "LinkedIn post · Raphaël Guilhem",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7473303695833763840/"
@@ -1303,6 +1329,7 @@
    "codes": [
     "R37"
    ],
+   "guide_related": true,
    "type": "Agent / skill",
    "watch_url": null
   },
@@ -1369,7 +1396,7 @@
    "date": "2026-06-16",
    "date_kind": "post",
    "generation": "old",
-   "flow_url": null,
+   "flow_url": "https://api.pletor.ai/s/ee9823ad-19a2-4ff7-97be-3f478687aa41",
    "guide_url": "https://pletor-ai.notion.site/Stop-boring-Real-Estate-Ads-381c9eaadd0d80ae8678fc80fc7a0e13",
    "source": {
     "label": "LinkedIn post · Ferdinand Terme",
@@ -1587,13 +1614,14 @@
    "date_kind": "dm",
    "generation": "old",
    "flow_url": null,
-   "guide_url": "https://leads.sh/l/8a9u1sqskisy/lucy-long-marret",
+   "guide_url": "https://pletor-ai.notion.site/Animate-Static-ads-with-Seedance-2-357c9eaadd0d80f49658cdf223714a39",
    "source": {
     "label": "Guide shared by Raphaël Guilhem",
     "url": "https://leads.sh/l/8a9u1sqskisy/lucy-long-marret"
    },
    "image": null,
    "origin": "guide",
+   "guide_related": false,
    "type": "Guide & resources",
    "watch_url": null
   },
@@ -1675,13 +1703,14 @@
    "date_kind": "dm",
    "generation": "old",
    "flow_url": null,
-   "guide_url": "https://leads.sh/l/17aoj1d34603/lucy-long-marret",
+   "guide_url": "https://pletor-ai.notion.site/15-Claude-Code-skills-for-creativity-And-free-bonus-343c9eaadd0d808ab382cd00852a6c74",
    "source": {
     "label": "Guide shared by Raphaël Guilhem",
     "url": "https://leads.sh/l/17aoj1d34603/lucy-long-marret"
    },
    "image": null,
    "origin": "guide",
+   "guide_related": false,
    "type": "Guide & resources",
    "watch_url": null
   },
@@ -1807,13 +1836,14 @@
    "date_kind": "dm",
    "generation": "old",
    "flow_url": "https://api.pletor.ai/s/39bc5bbb-472e-49f1-b867-4941c6a990f2",
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Seedance-2-x-UGC-3-343c9eaadd0d80ffb335d64d0088fc41",
    "source": {
     "label": "Guide shared by Ferdinand Terme",
     "url": "https://api.pletor.ai/s/39bc5bbb-472e-49f1-b867-4941c6a990f2"
    },
    "image": null,
    "origin": "guide",
+   "guide_related": true,
    "type": "Video",
    "watch_url": null
   },
@@ -1873,13 +1903,14 @@
    "date_kind": "estimate",
    "generation": "old",
    "flow_url": "https://app.pletor.ai/flow/1ac467bd-1a82-48cf-95ba-b1acf3bb692f",
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Fashion-Studio-campaign-2c8c9eaadd0d8017b9c2e8142888bef9",
    "source": {
     "label": "Pletor template board 2026",
     "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
    },
    "image": "img/fashion-photographer.jpg",
    "origin": "template",
+   "guide_related": true,
    "type": "Photo",
    "watch_url": null
   },
@@ -1895,13 +1926,14 @@
    "date_kind": "estimate",
    "generation": "old",
    "flow_url": "https://app.pletor.ai/flow/7a86ad5f-b77d-4b79-a354-5eaaf417d18a",
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/50-fashion-shots-in-one-click-2b8c9eaadd0d80f4b460ee0086e2f6e9",
    "source": {
     "label": "Pletor template board 2026",
     "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
    },
    "image": "img/fashion-google-drive.jpg",
    "origin": "template",
+   "guide_related": true,
    "type": "Photo",
    "watch_url": null
   },
@@ -1961,13 +1993,14 @@
    "date_kind": "estimate",
    "generation": "old",
    "flow_url": "https://api.pletor.ai/s/901fb29e-101a-4b81-b0c1-e1f2fcb03e29",
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Meta-ads-machine-with-Pletor-Batch-mode-37ac9eaadd0d80feabbed2747867be79",
    "source": {
     "label": "Pletor template board 2026",
     "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
    },
    "image": "img/fashion-meta-ads.jpg",
    "origin": "template",
+   "guide_related": true,
    "type": "Static ad",
    "watch_url": null
   },
@@ -2005,13 +2038,14 @@
    "date_kind": "estimate",
    "generation": "old",
    "flow_url": "https://api.pletor.ai/s/56bd654a-403b-424d-8999-017e94d56176",
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Discover-Pletor-Fashion-Brain-3fac9eaadd0d80809549eff746d8b78d",
    "source": {
     "label": "Pletor template board 2026",
     "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
    },
    "image": "img/fashion-on-brand-photo.jpg",
    "origin": "template",
+   "guide_related": true,
    "type": "Photo",
    "watch_url": null
   },
@@ -2049,13 +2083,14 @@
    "date_kind": "estimate",
    "generation": "old",
    "flow_url": "https://app.pletor.ai/flow/6d8aa171-5513-4ce9-afbc-39ff3252ee7c",
-   "guide_url": null,
+   "guide_url": "https://leads.sh/l/25tm2zpynfm5/lucy-long-marret",
    "source": {
     "label": "Pletor template board 2026",
     "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
    },
    "image": "img/ads-meta-generator.jpg",
    "origin": "template",
+   "guide_related": true,
    "type": "Static ad",
    "watch_url": null
   },
@@ -2071,13 +2106,14 @@
    "date_kind": "estimate",
    "generation": "old",
    "flow_url": "https://api.pletor.ai/s/a9223d5f-1b93-4520-8b92-5cf5d3282c12",
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Resize-at-scale-with-Pletor-Batch-mode-Claude-37dc9eaadd0d80c88a63c76e57171bd8",
    "source": {
     "label": "Pletor template board 2026",
     "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
    },
    "image": "img/ads-creatives-resizer.jpg",
    "origin": "template",
+   "guide_related": true,
    "type": "Static ad",
    "watch_url": null
   },
@@ -2093,13 +2129,14 @@
    "date_kind": "estimate",
    "generation": "old",
    "flow_url": "https://api.pletor.ai/s/4d2830df-14c1-4262-b364-7b71226d4c5f",
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Animate-Static-ads-with-Seedance-2-357c9eaadd0d80f49658cdf223714a39",
    "source": {
     "label": "Pletor template board 2026",
     "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
    },
    "image": "img/ads-static-animator.jpg",
    "origin": "template",
+   "guide_related": true,
    "type": "Video",
    "watch_url": null
   },
@@ -2181,13 +2218,14 @@
    "date_kind": "estimate",
    "generation": "old",
    "flow_url": "https://api.pletor.ai/s/19f9f4a4-06ed-414d-8db0-42983e5ba789",
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/one-camera-every-video-angle",
    "source": {
     "label": "Pletor template board 2026",
     "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
    },
    "image": "img/creative-camera-angle.jpg",
    "origin": "template",
+   "guide_related": true,
    "type": "Photo",
    "watch_url": null
   },
@@ -2291,13 +2329,14 @@
    "date_kind": "estimate",
    "generation": "old",
    "flow_url": "https://go.pletor.ai/RGUcampaign",
-   "guide_url": null,
+   "guide_url": "https://leads.sh/l/ajuvmbjav1ua/lucy-long-marret",
    "source": {
     "label": "Pletor template board 2026",
     "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
    },
    "image": "img/beauty-campaign-scratch.jpg",
    "origin": "template",
+   "guide_related": true,
    "type": "Photo",
    "watch_url": null
   },
@@ -2357,13 +2396,14 @@
    "date_kind": "estimate",
    "generation": "old",
    "flow_url": "https://api.pletor.ai/s/12719009-0d64-4260-82c0-45fd6237a92d",
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Seedance-2-x-UGC-3-343c9eaadd0d80ffb335d64d0088fc41",
    "source": {
     "label": "Pletor template board 2026",
     "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
    },
    "image": "img/beauty-cosmetics-ugc.jpg",
    "origin": "template",
+   "guide_related": true,
    "type": "Photo",
    "watch_url": null
   },
@@ -2379,13 +2419,14 @@
    "date_kind": "estimate",
    "generation": "old",
    "flow_url": "https://app.pletor.ai/flow/c4715707-0afe-4699-abb5-936bfa308f2d",
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Seedance-2-x-UGC-3-343c9eaadd0d80ffb335d64d0088fc41",
    "source": {
     "label": "Pletor template board 2026",
     "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
    },
    "image": "img/ugc-product-video.jpg",
    "origin": "template",
+   "guide_related": true,
    "type": "Video",
    "watch_url": null
   },
@@ -2423,13 +2464,14 @@
    "date_kind": "estimate",
    "generation": "old",
    "flow_url": null,
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/How-to-make-UGC-agents-with-Pletor-27cc9eaadd0d803586e7c4f3816520a7",
    "source": {
     "label": "Pletor template board 2026",
     "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
    },
    "image": "img/ugc-long-form-service.jpg",
    "origin": "template",
+   "guide_related": true,
    "type": "Video",
    "watch_url": null
   },
@@ -2445,13 +2487,14 @@
    "date_kind": "estimate",
    "generation": "old",
    "flow_url": "https://api.pletor.ai/s/e15c1f65-264b-43fa-b0bc-d2d6d43e8adc",
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Make-your-furniture-campaign-infinite-with-Pletor-293c9eaadd0d804d868cd0c041354bc4",
    "source": {
     "label": "Pletor template board 2026",
     "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
    },
    "image": "img/furniture-ads-generator.jpg",
    "origin": "template",
+   "guide_related": true,
    "type": "Static ad",
    "watch_url": null
   },
@@ -2489,13 +2532,14 @@
    "date_kind": "estimate",
    "generation": "old",
    "flow_url": "https://app.pletor.ai/flow/a9837b6f-53d9-4aea-b647-97aed6ad287e",
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Stop-boring-Real-Estate-Ads-381c9eaadd0d80ae8678fc80fc7a0e13",
    "source": {
     "label": "Pletor template board 2026",
     "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
    },
    "image": "img/realestate-video-tour.jpg",
    "origin": "template",
+   "guide_related": true,
    "type": "Video",
    "watch_url": null
   },
@@ -2511,13 +2555,14 @@
    "date_kind": "estimate",
    "generation": "old",
    "flow_url": "https://app.pletor.ai/flow/789d231c-f84f-4ef5-b75f-c897ce7ccb16",
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Stop-boring-Real-Estate-Ads-381c9eaadd0d80ae8678fc80fc7a0e13",
    "source": {
     "label": "Pletor template board 2026",
     "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
    },
    "image": "img/realestate-photographer.jpg",
    "origin": "template",
+   "guide_related": true,
    "type": "Photo",
    "watch_url": null
   },
@@ -2533,13 +2578,14 @@
    "date_kind": "estimate",
    "generation": "old",
    "flow_url": "https://app.pletor.ai/flow/97c9d66a-674a-47c0-b0fb-92a9c5b7d217",
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Stop-boring-Real-Estate-Ads-381c9eaadd0d80ae8678fc80fc7a0e13",
    "source": {
     "label": "Pletor template board 2026",
     "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
    },
    "image": "img/realestate-lifestyle.jpg",
    "origin": "template",
+   "guide_related": true,
    "type": "Photo",
    "watch_url": null
   },
@@ -2863,13 +2909,14 @@
    "date_kind": "estimate",
    "generation": "old",
    "flow_url": "https://app.pletor.ai/flow/2b6536ee-47c4-4606-93bc-7084656781e4",
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Seedance-2-x-UGC-3-343c9eaadd0d80ffb335d64d0088fc41",
    "source": {
     "label": "Nano Influencer resources board",
     "url": "https://www.figma.com/board/JCXTkHrEdFJjFLu00e6OMh/Nano-Influencer-RESSOURCES"
    },
    "image": "img/ugc-easiest.jpg",
    "origin": "template",
+   "guide_related": true,
    "type": "Video",
    "watch_url": null
   },
@@ -2929,13 +2976,14 @@
    "date_kind": "estimate",
    "generation": "old",
    "flow_url": "https://app.pletor.ai/flow/750cf0dd-5c82-47f3-9bdd-a935544731b8",
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Make-your-furniture-campaign-infinite-with-Pletor-293c9eaadd0d804d868cd0c041354bc4",
    "source": {
     "label": "Nano Influencer resources board",
     "url": "https://www.figma.com/board/JCXTkHrEdFJjFLu00e6OMh/Nano-Influencer-RESSOURCES"
    },
    "image": "img/furniture-catalog-loop.jpg",
    "origin": "template",
+   "guide_related": true,
    "type": "Photo",
    "watch_url": null
   },
@@ -3127,13 +3175,14 @@
    "date_kind": "post",
    "generation": "old",
    "flow_url": "https://app.pletor.ai/flow/b5e02403-4a49-4263-96c0-638fd87727f4",
-   "guide_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Make-your-furniture-campaign-infinite-with-Pletor-293c9eaadd0d804d868cd0c041354bc4",
    "source": {
     "label": "LinkedIn post · Ferdinand Terme",
     "url": "https://www.linkedin.com/posts/ferdinandterme_this-agent-reinvented-this-zara-home-campaign-ugcPost-7386372990764232704-0957/"
    },
    "image": "img/furniture-campaign-generator.jpg",
    "origin": "template",
+   "guide_related": true,
    "type": "Photo",
    "watch_url": null
   }
