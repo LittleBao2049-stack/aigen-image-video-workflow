@@ -1,0 +1,3141 @@
+{
+ "updated": "2026-12-08",
+ "cutoff": "2026-08-01",
+ "cards": [
+  {
+   "id": "open-source-fashion-brain",
+   "title": "Open-source AI Fashion Brain",
+   "keyword": "15 flows · 991 ads analysed",
+   "category": "Fashion",
+   "output": "Agent / skill",
+   "one_liner": "A fashion knowledge base you can plug into Pletor or Claude: art directions, flows and 991 analysed ads.",
+   "you_bring": "Your products + a chosen art direction",
+   "date": "2026-11-25",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": "https://claude.ai/artifact/43mVjuBiCFPqRGxxbRRDxa",
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531299504365527041/"
+   },
+   "also": null,
+   "image": "img/open-source-fashion-brain.jpg",
+   "origin": "post",
+   "codes": [
+    "R1"
+   ],
+   "type": "Agent / skill",
+   "watch_url": null
+  },
+  {
+   "id": "supplements-ads-funnel",
+   "title": "Supplement Meta ads funnel report",
+   "keyword": "1,358 ads mapped by funnel stage",
+   "category": "Ads",
+   "output": "Ad library & research",
+   "one_liner": "The longest-running ads of 49 supplement brands, sorted from unaware to most-aware.",
+   "you_bring": "Nothing — open the report",
+   "date": "2026-11-18",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": "https://claude.ai/artifact/Sgi7FDV5NDHCFdxjb3pjCb?sk=V19l3u_CFRjvjpXxfG0YqQ",
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528802060021030912/"
+   },
+   "also": null,
+   "image": "img/supplements-ads-funnel.jpg",
+   "origin": "post",
+   "codes": [
+    "F3"
+   ],
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "shop-the-scene",
+   "title": "Shop-the-scene landing page",
+   "keyword": "Shoppable editorial page",
+   "category": "Creative",
+   "output": "Web page",
+   "one_liner": "An immersive landing page where every item in a styled scene is clickable to buy.",
+   "you_bring": "A set of styled looks or product photos",
+   "date": "2026-11-05",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7524087028079284224/"
+   },
+   "also": null,
+   "image": "img/shop-the-scene.jpg",
+   "origin": "post",
+   "codes": [
+    "F4"
+   ],
+   "type": "Agent / skill",
+   "watch_url": null
+  },
+  {
+   "id": "furniture-video-claude-code",
+   "title": "Furniture videos at scale with Claude Code",
+   "keyword": "Brief → consistent furniture films",
+   "category": "Furniture",
+   "output": "Video",
+   "one_liner": "Claude Code drives Pletor and Seedance 2.5 to make on-brand furniture videos in volume.",
+   "you_bring": "Furniture photos + brief + brand rules",
+   "date": "2026-11-04",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7523729077841752064/"
+   },
+   "also": null,
+   "image": "img/furniture-video-claude-code.jpg",
+   "origin": "post",
+   "codes": [
+    "F5"
+   ],
+   "type": "Video",
+   "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7523729077841752064?compact=1"
+  },
+  {
+   "id": "supplements-studio",
+   "title": "Open-source supplements studio",
+   "keyword": "25 skills for supplement brands",
+   "category": "Brand brain & agents",
+   "output": "Agent / skill",
+   "one_liner": "Flows and skills for supplement brands: packshots, ads, social and video from phone photos.",
+   "you_bring": "Supplement products (phone photos are fine)",
+   "date": "2026-11-04",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": "https://leads.sh/l/du6bmxv8bawf/lucy-long-marret",
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7523675494530252801/"
+   },
+   "also": null,
+   "image": "img/supplements-studio.jpg",
+   "origin": "post",
+   "codes": [
+    "R3"
+   ],
+   "type": "Agent / skill",
+   "watch_url": null
+  },
+  {
+   "id": "lingerie-studio",
+   "title": "Open-source lingerie AI studio",
+   "keyword": "15 skills for lingerie & swim",
+   "category": "Fashion",
+   "output": "Agent / skill",
+   "one_liner": "A ready-made studio of Pletor flows and Claude skills for lingerie and swimwear brands.",
+   "you_bring": "Products + model casting",
+   "date": "2026-11-03",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7523370121851998209/"
+   },
+   "also": null,
+   "image": "img/lingerie-studio.jpg",
+   "origin": "post",
+   "codes": [
+    "F6"
+   ],
+   "type": "Agent / skill",
+   "watch_url": null
+  },
+  {
+   "id": "fashion-lighting",
+   "title": "Direct lighting like a pro",
+   "keyword": "20 lighting setups, 1 photo",
+   "category": "Fashion",
+   "output": "Guide",
+   "one_liner": "Lighting recipes that remove the cheap “AI look”, from studio to golden hour, as prompts and a flow.",
+   "you_bring": "A fashion portrait + the mood you want",
+   "date": "2026-10-29",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/pletor-fashion-brain-lighting",
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7521569649193492480/"
+   },
+   "also": [
+    {
+     "label": "LinkedIn post · Ferdinand Terme",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7511049329118380033/"
+    },
+    {
+     "label": "LinkedIn post · Raphaël Guilhem",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7513207815927218176/"
+    }
+   ],
+   "image": "img/fashion-lighting.jpg",
+   "origin": "post",
+   "codes": [
+    "F7",
+    "F14",
+    "R14"
+   ],
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "brand-brain-playbook",
+   "title": "Brand Brain playbook",
+   "keyword": "Website → reusable brand brain",
+   "category": "Brand brain & agents",
+   "output": "Guide",
+   "one_liner": "How a DTC brand turns its site, rules and best ads into a brain Claude and Pletor reuse for every visual.",
+   "you_bring": "Your brand website",
+   "date": "2026-10-28",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": "https://claude.ai/artifact/X7wbQghnjWt74Crk1GrGCU",
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7521129122098515968/"
+   },
+   "also": [
+    {
+     "label": "LinkedIn post · Ferdinand Terme",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7520834074509320192/"
+    }
+   ],
+   "image": "img/brand-brain-playbook.jpg",
+   "origin": "post",
+   "codes": [
+    "R5",
+    "F8"
+   ],
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "fashion-mcp",
+   "title": "Fashion MCP for creative workflows",
+   "keyword": "Ask your brief, get the shot",
+   "category": "Fashion",
+   "output": "Guide",
+   "one_liner": "The playbook behind 200+ fashion clients, connected to your tools through MCP.",
+   "you_bring": "Your recurring creative questions",
+   "date": "2026-10-22",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/fashion-mcp-for-creative-workflows-",
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7519009289768820736/"
+   },
+   "also": null,
+   "image": "img/fashion-mcp.jpg",
+   "origin": "post",
+   "codes": [
+    "F9"
+   ],
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "furniture-3d-walkthrough",
+   "title": "Furniture walkthrough from a 3D block-out",
+   "keyword": "3D mock-up → cinematic walk",
+   "category": "Furniture",
+   "output": "Video",
+   "one_liner": "A simple 3D block-out guides Wan 3.0 to film a smooth walk-through around your furniture.",
+   "you_bring": "Furniture photos + rough 3D scene",
+   "date": "2026-10-22",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7519009212652429313/"
+   },
+   "also": null,
+   "image": "img/furniture-3d-walkthrough.jpg",
+   "origin": "post",
+   "codes": [
+    "R7"
+   ],
+   "type": "Video",
+   "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7519009212652429313?compact=1"
+  },
+  {
+   "id": "fashion-ads-library",
+   "title": "Fashion ads library",
+   "keyword": "991 fashion ads, filterable",
+   "category": "Fashion",
+   "output": "Ad library & research",
+   "one_liner": "Every ad 50 fashion brands are running, scraped and sorted so you can see what keeps paying.",
+   "you_bring": "Nothing — browse and filter",
+   "date": "2026-10-21",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7518597981751803904/"
+   },
+   "also": [
+    {
+     "label": "LinkedIn post · Ferdinand Terme",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7518281324777091072/"
+    }
+   ],
+   "image": "img/fashion-ads-library.jpg",
+   "origin": "post",
+   "codes": [
+    "R8",
+    "F10"
+   ],
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "discover-fashion-brain",
+   "title": "Discover the AI Fashion Brain",
+   "keyword": "Fashion know-how in one brain",
+   "category": "Fashion",
+   "output": "Guide",
+   "one_liner": "The first fashion brain: camera, light, poses and art direction packed for AI agents.",
+   "you_bring": "Your fashion briefs",
+   "date": "2026-10-15",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Discover-Pletor-Fashion-Brain-3fac9eaadd0d80809549eff746d8b78d",
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7516471654089113600/"
+   },
+   "also": null,
+   "image": "img/discover-fashion-brain.jpg",
+   "origin": "post",
+   "codes": [
+    "F11"
+   ],
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "editable-ai-ads",
+   "title": "Editable AI ads",
+   "keyword": "Fix the typo, keep the ad",
+   "category": "Ads",
+   "output": "Static ad",
+   "one_liner": "Opus 5.5 rebuilds AI ads as editable layers, so text and details can be changed without re-generating.",
+   "you_bring": "Any static ad",
+   "date": "2026-10-14",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7516085248233848832/"
+   },
+   "also": [
+    {
+     "label": "LinkedIn post · Ferdinand Terme",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7510667377777356800/"
+    }
+   ],
+   "image": "img/editable-ai-ads.jpg",
+   "origin": "post",
+   "codes": [
+    "R10",
+    "F15"
+   ],
+   "type": "Static ad",
+   "watch_url": null
+  },
+  {
+   "id": "fashion-use-cases",
+   "title": "18 AI use cases for fashion",
+   "keyword": "18 flows on one Figma board",
+   "category": "Fashion",
+   "output": "Guide",
+   "one_liner": "Every fashion use case in one board: catalog, campaign, colourways, poses and more.",
+   "you_bring": "Your fashion brand’s needs",
+   "date": "2026-10-13",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7515689786322518017/"
+   },
+   "also": [
+    {
+     "label": "LinkedIn post · Raphaël Guilhem",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7518260050415628290/"
+    }
+   ],
+   "image": "img/fashion-use-cases.jpg",
+   "origin": "post",
+   "codes": [
+    "R11",
+    "R9"
+   ],
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "become-anyone-any-angle",
+   "title": "Become anyone, from any angle",
+   "keyword": "1 take → new room, person, angle",
+   "category": "Video",
+   "output": "Video",
+   "one_liner": "Re-shoot a 25-second desk video with a new set, a new person and endless camera angles.",
+   "you_bring": "A quick video filmed at your desk",
+   "date": "2026-10-07",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Become-Anyone-From-Any-Angle-The-One-Take-AI-Video-Guide-3f1c9eaadd0d80a09f59cec02d88d0f9",
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7513515991704788993/"
+   },
+   "also": null,
+   "image": "img/become-anyone-any-angle.jpg",
+   "origin": "post",
+   "codes": [
+    "R13"
+   ],
+   "type": "Video",
+   "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7513515991704788993?compact=1"
+  },
+  {
+   "id": "camera-moves",
+   "title": "Direct AI camera moves",
+   "keyword": "Camera moves that stop the scroll",
+   "category": "Video",
+   "output": "Guide",
+   "one_liner": "A guide, Claude skill and flow to pick the right camera move for each shot.",
+   "you_bring": "A video idea + the intent of the shot",
+   "date": "2026-10-06",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Pletor-fashion-brain-camera-moves-3f1c9eaadd0d80498970c7a4fbf6851a",
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7513206361065758720/"
+   },
+   "also": [
+    {
+     "label": "LinkedIn post · Raphaël Guilhem",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7513901051859795968/"
+    }
+   ],
+   "image": "img/camera-moves.jpg",
+   "origin": "post",
+   "codes": [
+    "F13",
+    "R12"
+   ],
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "camera-prompt-library",
+   "title": "Camera movement prompt library",
+   "keyword": "Free camera-move prompts",
+   "category": "Video",
+   "output": "Prompt library",
+   "one_liner": "A free website of tested camera-move prompts for AI video.",
+   "you_bring": "The move you want",
+   "date": "2026-09-30",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7511008191128842240/"
+   },
+   "also": null,
+   "image": "img/camera-prompt-library.jpg",
+   "origin": "post",
+   "codes": [
+    "R15"
+   ],
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "angle-prompt-library",
+   "title": "Camera angle prompt library",
+   "keyword": "Free angle prompts",
+   "category": "Fashion",
+   "output": "Prompt library",
+   "one_liner": "A free website of camera-angle prompts to vary any fashion shot.",
+   "you_bring": "A reference photo",
+   "date": "2026-09-29",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7510618076111847424/"
+   },
+   "also": null,
+   "image": "img/angle-prompt-library.jpg",
+   "origin": "post",
+   "codes": [
+    "R16"
+   ],
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "pose-prompt-library",
+   "title": "Model pose prompt library",
+   "keyword": "Free pose prompts",
+   "category": "Fashion",
+   "output": "Prompt library",
+   "one_liner": "A free website of model-pose prompts so AI models stop standing stiff.",
+   "you_bring": "A reference photo",
+   "date": "2026-09-28",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7510292274606530562/"
+   },
+   "also": null,
+   "image": "img/pose-prompt-library.jpg",
+   "origin": "post",
+   "codes": [
+    "R17"
+   ],
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "jev-self-evolving-ads",
+   "title": "Self-evolving ad machine (JEV)",
+   "keyword": "Ads that learn every week",
+   "category": "Ads",
+   "output": "Agent / skill",
+   "one_liner": "Opus 5.5, JEV and a Pletor brain score competitors and generate better ads on a loop.",
+   "you_bring": "Brand + competitor list + JEV key",
+   "date": "2026-09-24",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7508857953060384770/"
+   },
+   "also": [
+    {
+     "label": "LinkedIn post · Ferdinand Terme",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7508490366430674944/"
+    }
+   ],
+   "image": "img/jev-self-evolving-ads.jpg",
+   "origin": "post",
+   "codes": [
+    "F16",
+    "F17"
+   ],
+   "type": "Agent / skill",
+   "watch_url": null
+  },
+  {
+   "id": "jev-competitor-scoring",
+   "title": "Score 120 competitor ads with Opus 5.5",
+   "keyword": "Competitor ads, ranked",
+   "category": "Ads",
+   "output": "Ad library & research",
+   "one_liner": "Opus 5.5 and JEV grade a competitor set’s Meta ads and explain what works.",
+   "you_bring": "Your brand + competitor list",
+   "date": "2026-09-23",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7508506344052854784/"
+   },
+   "also": null,
+   "image": "img/jev-competitor-scoring.jpg",
+   "origin": "post",
+   "codes": [
+    "R18"
+   ],
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "animate-paintings",
+   "title": "Animate famous paintings",
+   "keyword": "Masterpieces in motion",
+   "category": "Video",
+   "output": "Video",
+   "one_liner": "Turns a classic painting into a cinematic animated shot with Seedance 2.5.",
+   "you_bring": "A painting + creative direction",
+   "date": "2026-09-18",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7506652751121084417/"
+   },
+   "also": null,
+   "image": "img/animate-paintings.jpg",
+   "origin": "post",
+   "codes": [
+    "F19"
+   ],
+   "type": "Video",
+   "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7506652751121084417?compact=1"
+  },
+  {
+   "id": "tv-commercial-seedance",
+   "title": "TV commercials with Seedance 2.5",
+   "keyword": "Storyboard + 3D = real motion",
+   "category": "Video",
+   "output": "Video",
+   "one_liner": "Storyboards and optional 3D input give AI video believable physics for dance and action.",
+   "you_bring": "Character reference + motion brief",
+   "date": "2026-09-17",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/TV-Commercials-with-Seedance-2-5-3c9c9eaadd0d80e09c2ace5fc7bf1fc2",
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7506343529997164547/"
+   },
+   "also": null,
+   "image": "img/tv-commercial-seedance.jpg",
+   "origin": "post",
+   "codes": [
+    "F20"
+   ],
+   "type": "Video",
+   "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7506343529997164547?compact=1"
+  },
+  {
+   "id": "one-camera-every-angle",
+   "title": "One camera, every video angle",
+   "keyword": "Static shot → infinite angles",
+   "category": "Video",
+   "output": "Video",
+   "one_liner": "Claude Code, Seedance 2.5 and Pletor MCP turn one fixed-camera video into every angle.",
+   "you_bring": "A fixed-camera video",
+   "date": "2026-09-17",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/one-camera-every-video-angle",
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7506298166992920576/"
+   },
+   "also": null,
+   "image": "img/one-camera-every-angle.jpg",
+   "origin": "post",
+   "codes": [
+    "R19"
+   ],
+   "type": "Video",
+   "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7506298166992920576?compact=1"
+  },
+  {
+   "id": "astra-meta-ads",
+   "title": "Astra + GPT Image 2.5 self-improving Meta ads",
+   "keyword": "Product URL → Meta ads",
+   "category": "Ads",
+   "output": "Agent / skill",
+   "one_liner": "Astra plans the strategy, GPT Image 2.5 makes the ads, Pletor MCP closes the loop.",
+   "you_bring": "A product URL",
+   "date": "2026-09-09",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Astra-GPT-Image-2-5-Self-improving-Meta-Ads-3dbc9eaadd0d80688480c7dac6e17147",
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7503424728133713920/"
+   },
+   "also": null,
+   "image": "img/astra-meta-ads.jpg",
+   "origin": "post",
+   "codes": [
+    "F22"
+   ],
+   "type": "Agent / skill",
+   "watch_url": null
+  },
+  {
+   "id": "astra-animate-statics",
+   "title": "Animate static ads in any style (Astra)",
+   "keyword": "1 pack → any style",
+   "category": "Ads",
+   "output": "Video",
+   "one_liner": "Astra and Seedance 2.5 animate a static ad in any visual style you name.",
+   "you_bring": "A reference image or brief",
+   "date": "2026-09-08",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7503073550153482240/"
+   },
+   "also": null,
+   "image": "img/astra-animate-statics.jpg",
+   "origin": "post",
+   "codes": [
+    "R21"
+   ],
+   "type": "Video",
+   "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7503073550153482240?compact=1"
+  },
+  {
+   "id": "remake-viral-ad",
+   "title": "Remake a viral ad with a new person",
+   "keyword": "Real ad → AI version",
+   "category": "UGC",
+   "output": "Video",
+   "one_liner": "Keeps the script and pacing of an ad that converts, swaps in a new on-camera person.",
+   "you_bring": "A winning ad + a photo of the new person",
+   "date": "2026-09-03",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Seedance-2-x-UGC-3-343c9eaadd0d80ffb335d64d0088fc41",
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7501219511216488449/"
+   },
+   "also": null,
+   "image": "img/remake-viral-ad.jpg",
+   "origin": "post",
+   "codes": [
+    "R22"
+   ],
+   "type": "Video",
+   "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7501219511216488449?compact=1"
+  },
+  {
+   "id": "teach-fashion-poses",
+   "title": "Teach fashion poses to AI",
+   "keyword": "Poses that stop the scroll",
+   "category": "Fashion",
+   "output": "Guide",
+   "one_liner": "A tested pose guide made with photographers, plus the skill that applies it to your model.",
+   "you_bring": "Model + outfit",
+   "date": "2026-09-02",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Teach-fashion-poses-to-AI-3b4c9eaadd0d80b8af26c6c43b8e86f0",
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7500886923368984576/"
+   },
+   "also": [
+    {
+     "label": "LinkedIn post · Ferdinand Terme",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7491099718882766848/"
+    }
+   ],
+   "image": "img/teach-fashion-poses.jpg",
+   "origin": "post",
+   "codes": [
+    "F23",
+    "F27"
+   ],
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "ecom-agent-library",
+   "title": "80+ e-commerce marketing agents",
+   "keyword": "Store URL → agent library",
+   "category": "Brand brain & agents",
+   "output": "Agent / skill",
+   "one_liner": "The largest library of ready e-commerce agents: packshots, ads, video and more.",
+   "you_bring": "Store URL or product photos",
+   "date": "2026-09-01",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7500473776694919170/"
+   },
+   "also": null,
+   "image": "img/ecom-agent-library.jpg",
+   "origin": "post",
+   "codes": [
+    "R23"
+   ],
+   "type": "Agent / skill",
+   "watch_url": null
+  },
+  {
+   "id": "crocs-commercial",
+   "title": "A brand commercial in one hour",
+   "keyword": "Brief → finished spot",
+   "category": "Video",
+   "output": "Video",
+   "one_liner": "From a website and one-line brief to a polished brand commercial, storyboard first.",
+   "you_bring": "Brand website + one-line brief",
+   "date": "2026-08-27",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7498709815842701312/"
+   },
+   "also": null,
+   "image": "img/crocs-commercial.jpg",
+   "origin": "post",
+   "codes": [
+    "F24"
+   ],
+   "type": "Video",
+   "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7498709815842701312?compact=1"
+  },
+  {
+   "id": "vox-style-animation",
+   "title": "Vox-style brand animation",
+   "keyword": "Explainer-style brand film",
+   "category": "Video",
+   "output": "Agent / skill",
+   "one_liner": "A Claude skill for collage, map and archive-style animations that tell your brand story.",
+   "you_bring": "Product + brand story",
+   "date": "2026-08-27",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Vox-style-animations-to-boost-your-brand-storytelling-3a5c9eaadd0d806d9e3ce1ab77691089",
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7498688291030867968/"
+   },
+   "also": [
+    {
+     "label": "LinkedIn post · Ferdinand Terme",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485664808130822144/"
+    }
+   ],
+   "image": "img/vox-style-animation.jpg",
+   "origin": "post",
+   "codes": [
+    "R24",
+    "F30"
+   ],
+   "type": "Agent / skill",
+   "watch_url": null
+  },
+  {
+   "id": "seedance-ugc-skill",
+   "title": "Seedance 2.5 AI UGC skill",
+   "keyword": "Real creator → AI UGC",
+   "category": "UGC",
+   "output": "Agent / skill",
+   "one_liner": "A Claude skill that keeps voice and product consistent across AI UGC videos.",
+   "you_bring": "A real creator video + your product",
+   "date": "2026-08-26",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Seedance-2-x-UGC-3-343c9eaadd0d80ffb335d64d0088fc41",
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7498350085932564480/"
+   },
+   "also": null,
+   "image": "img/seedance-ugc-skill.jpg",
+   "origin": "post",
+   "codes": [
+    "F25"
+   ],
+   "type": "Agent / skill",
+   "watch_url": null
+  },
+  {
+   "id": "ai-ugc-influencer",
+   "title": "An AI UGC influencer in 2 minutes",
+   "keyword": "Brand → creator video",
+   "category": "UGC",
+   "output": "Video",
+   "one_liner": "A 12-frame storyboard and Seedance 2.5 create a consistent AI creator for your brand.",
+   "you_bring": "Brand, audience and tone",
+   "date": "2026-08-25",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7497951421796110336/"
+   },
+   "also": null,
+   "image": "img/ai-ugc-influencer.jpg",
+   "origin": "post",
+   "codes": [
+    "R26"
+   ],
+   "type": "Video",
+   "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7497951421796110336?compact=1"
+  },
+  {
+   "id": "seedance-ecom-cases",
+   "title": "Seedance 2.5: 12 e-commerce use cases",
+   "keyword": "Tested model handbook",
+   "category": "Video",
+   "output": "Guide",
+   "one_liner": "Findings and hand-over notes from 12 real e-commerce video tests with Seedance 2.5.",
+   "you_bring": "Nothing — read and reuse",
+   "date": "2026-08-20",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7496170607286456320/"
+   },
+   "also": null,
+   "image": "img/seedance-ecom-cases.jpg",
+   "origin": "post",
+   "codes": [
+    "F26"
+   ],
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "pose-system",
+   "title": "Pose system for AI models",
+   "keyword": "Pose system 2.0",
+   "category": "Fashion",
+   "output": "Photo",
+   "one_liner": "A pose workflow that moves AI models naturally, used by 100+ fashion teams.",
+   "you_bring": "A model (uploaded or generated) + outfit",
+   "date": "2026-08-20",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7496147727458832385/"
+   },
+   "also": [
+    {
+     "label": "LinkedIn post · Raphaël Guilhem",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7498309522604646400/"
+    }
+   ],
+   "image": "img/pose-system.jpg",
+   "origin": "post",
+   "codes": [
+    "R27",
+    "R25"
+   ],
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "static-to-motion",
+   "title": "Static to motion design, text intact",
+   "keyword": "Static ad → motion",
+   "category": "Ads",
+   "output": "Video",
+   "one_liner": "A Claude skill that animates statics into motion design without breaking the text.",
+   "you_bring": "A static ad",
+   "date": "2026-08-18",
+   "date_kind": "post",
+   "generation": "new",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7495411118597767168/"
+   },
+   "also": null,
+   "image": "img/static-to-motion.jpg",
+   "origin": "post",
+   "codes": [
+    "R28"
+   ],
+   "type": "Video",
+   "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7495411118597767168?compact=1"
+  },
+  {
+   "id": "static-to-video-skill",
+   "title": "Turn static ads into videos",
+   "keyword": "Winning static → video ad",
+   "category": "Ads",
+   "output": "Agent / skill",
+   "one_liner": "A Claude skill that animates your best-performing static ads into video.",
+   "you_bring": "A winning Meta static ad",
+   "date": "2026-07-28",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Animate-static-ads-3abc9eaadd0d80e3bc7ed1f80b9bd7c3",
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7487838340264865792/"
+   },
+   "also": null,
+   "image": "img/static-to-video-skill.jpg",
+   "origin": "post",
+   "codes": [
+    "F29"
+   ],
+   "type": "Agent / skill",
+   "watch_url": null
+  },
+  {
+   "id": "any-style-animated-ads",
+   "title": "Animated ads in any style",
+   "keyword": "Brief → styled animation",
+   "category": "Ads",
+   "output": "Agent / skill",
+   "one_liner": "A Claude skill that turns a reference or brief into an animated ad in any style.",
+   "you_bring": "A reference image or brief",
+   "date": "2026-07-22",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485634191582400512/"
+   },
+   "also": null,
+   "image": "img/any-style-animated-ads.jpg",
+   "origin": "post",
+   "codes": [
+    "R29"
+   ],
+   "type": "Agent / skill",
+   "watch_url": null
+  },
+  {
+   "id": "restyle-video-ads",
+   "title": "Restyle video ads (Google Omni)",
+   "keyword": "1 video → Lego, Pixar, puppet…",
+   "category": "Video",
+   "output": "Video",
+   "one_liner": "Re-renders one video in many styles to multiply creative diversity.",
+   "you_bring": "An existing video + target styles",
+   "date": "2026-07-17",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": "https://api.pletor.ai/s/fe99d8e8-7b49-4362-a8c7-d4931d22d335",
+   "guide_url": "https://pletor-ai.notion.site/Restyle-your-video-ads-to-increase-creative-diversity-3a0c9eaadd0d80b5b423f76d22296f39",
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7483821864813944832/"
+   },
+   "also": [
+    {
+     "label": "LinkedIn post · Raphaël Guilhem",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7483437235426643968/"
+    }
+   ],
+   "image": "img/restyle-video-ads.jpg",
+   "origin": "post",
+   "codes": [
+    "F31",
+    "R31"
+   ],
+   "type": "Video",
+   "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7483821864813944832?compact=1"
+  },
+  {
+   "id": "creator-15-ads-a-day",
+   "title": "15–20 animated ads a day: a creator case",
+   "keyword": "1 product, daily ads",
+   "category": "Ads",
+   "output": "Agent / skill",
+   "one_liner": "How one creator ships 15–20 animated ads per product every day with a Claude skill.",
+   "you_bring": "One product",
+   "date": "2026-07-17",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Leo De Matos（创作者）",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7483916067816386560/"
+   },
+   "also": null,
+   "image": "img/creator-15-ads-a-day.jpg",
+   "origin": "post",
+   "codes": [
+    "R30"
+   ],
+   "type": "Agent / skill",
+   "watch_url": null
+  },
+  {
+   "id": "style-is-the-hook",
+   "title": "Style is the hook: origami, Vox, Lego",
+   "keyword": "1 script, many styles",
+   "category": "Video",
+   "output": "Video",
+   "one_liner": "One core script rendered in several bold styles, because the style itself is the hook.",
+   "you_bring": "One core script",
+   "date": "2026-07-15",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7483071451001081856/"
+   },
+   "also": null,
+   "image": "img/style-is-the-hook.jpg",
+   "origin": "post",
+   "codes": [
+    "R32"
+   ],
+   "type": "Video",
+   "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7483071451001081856?compact=1"
+  },
+  {
+   "id": "loop-drive-series",
+   "title": "Loop mode + Google Drive: a whole series",
+   "keyword": "Drive folder → full series",
+   "category": "Fashion",
+   "output": "Photo",
+   "one_liner": "Loop mode reads your Drive catalog and shoots the full series in one click.",
+   "you_bring": "Catalog in Google Drive",
+   "date": "2026-07-08",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7480554883864047616/"
+   },
+   "also": null,
+   "image": "img/loop-drive-series.jpg",
+   "origin": "post",
+   "codes": [
+    "R33"
+   ],
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "creative-brain",
+   "title": "The AI Creative Brain",
+   "keyword": "Your brand, remembered",
+   "category": "Brand brain & agents",
+   "output": "Agent / skill",
+   "one_liner": "A brain that stores tone, visuals, rules and best ads so every agent stays on brand.",
+   "you_bring": "Brand website + guidelines + best ads",
+   "date": "2026-07-07",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7480178819333619712/"
+   },
+   "also": [
+    {
+     "label": "LinkedIn post · Raphaël Guilhem",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7478415805869654017/"
+    },
+    {
+     "label": "LinkedIn post · Raphaël Guilhem",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7472564859658903552/"
+    }
+   ],
+   "image": "img/creative-brain.jpg",
+   "origin": "post",
+   "codes": [
+    "R34",
+    "R35",
+    "R39"
+   ],
+   "type": "Agent / skill",
+   "watch_url": null
+  },
+  {
+   "id": "blog-to-video-geo",
+   "title": "Turn blog posts into videos for GEO",
+   "keyword": "Article → video",
+   "category": "Creative",
+   "output": "Video",
+   "one_liner": "Each blog article becomes a short video, so AI search engines find and cite you more.",
+   "you_bring": "A blog article",
+   "date": "2026-06-25",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Boost-your-GEO-by-turning-your-blog-posts-into-videos-38ac9eaadd0d80879758fcc65c901885",
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7475886705053675520/"
+   },
+   "also": null,
+   "image": "img/blog-to-video-geo.jpg",
+   "origin": "post",
+   "codes": [
+    "F34"
+   ],
+   "type": "Video",
+   "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7475886705053675520?compact=1"
+  },
+  {
+   "id": "zalando-playbook",
+   "title": "From 0 to 90% AI e-commerce content",
+   "keyword": "Scaling playbook",
+   "category": "Brand brain & agents",
+   "output": "Guide",
+   "one_liner": "How a large retailer moved most of its e-commerce content to AI in a year, step by step.",
+   "you_bring": "Your existing assets",
+   "date": "2026-06-23",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7475117451698065408/"
+   },
+   "also": null,
+   "image": "img/zalando-playbook.jpg",
+   "origin": "post",
+   "codes": [
+    "R36"
+   ],
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "lingerie-tips",
+   "title": "Shoot lingerie & swimwear without blocks",
+   "keyword": "Sensitive-category tips",
+   "category": "Fashion",
+   "output": "Guide",
+   "one_liner": "Model settings and prompts that let you shoot lingerie and swimwear without refusals.",
+   "you_bring": "Lingerie or swim products",
+   "date": "2026-06-19",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7473640479373524992/"
+   },
+   "also": null,
+   "image": "img/lingerie-tips.jpg",
+   "origin": "post",
+   "codes": [
+    "F35"
+   ],
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "pletor-template-pack",
+   "title": "The best of 1,000+ workflows",
+   "keyword": "Template pack",
+   "category": "Brand brain & agents",
+   "output": "Agent / skill",
+   "one_liner": "A pack of the strongest Pletor templates from a year of building, ready to duplicate.",
+   "you_bring": "Nothing — duplicate and adapt",
+   "date": "2026-06-18",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7473303695833763840/"
+   },
+   "also": null,
+   "image": "img/pletor-template-pack.jpg",
+   "origin": "post",
+   "codes": [
+    "R37"
+   ],
+   "type": "Agent / skill",
+   "watch_url": null
+  },
+  {
+   "id": "jewellery-pdp-app",
+   "title": "Jewellery PDP video app",
+   "keyword": "Workflow → app for your team",
+   "category": "Beauty & accessories",
+   "output": "Agent / skill",
+   "one_liner": "Publishes a jewellery video workflow as a simple app anyone on the team can run.",
+   "you_bring": "10+ jewellery packshots",
+   "date": "2026-06-17",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Create-an-app-that-makes-high-quality-PDP-videos-383c9eaadd0d80079783e2347f85d473",
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7472982002678366209/"
+   },
+   "also": null,
+   "image": "img/jewellery-pdp-app.jpg",
+   "origin": "post",
+   "codes": [
+    "F36"
+   ],
+   "type": "Agent / skill",
+   "watch_url": null
+  },
+  {
+   "id": "kumar-method",
+   "title": "Trend-jacking workflow (Kumar method)",
+   "keyword": "Trend → video in hours",
+   "category": "Video",
+   "output": "Video",
+   "one_liner": "Turns the week’s hottest creator trend into your own branded video, fast.",
+   "you_bring": "This week’s trending topic",
+   "date": "2026-06-17",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7472997007767556097/"
+   },
+   "also": null,
+   "image": "img/kumar-method.jpg",
+   "origin": "post",
+   "codes": [
+    "R38"
+   ],
+   "type": "Video",
+   "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7472997007767556097?compact=1"
+  },
+  {
+   "id": "real-estate-ads",
+   "title": "Real-estate ads that aren’t boring",
+   "keyword": "Listing → story video",
+   "category": "Real estate",
+   "output": "Video",
+   "one_liner": "Property photos turned into a story-driven video ad with Nano Banana 2 and Seedance 2.",
+   "you_bring": "Photos of one property",
+   "date": "2026-06-16",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Stop-boring-Real-Estate-Ads-381c9eaadd0d80ae8678fc80fc7a0e13",
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7472620769496449024/"
+   },
+   "also": null,
+   "image": "img/real-estate-ads.jpg",
+   "origin": "post",
+   "codes": [
+    "F37"
+   ],
+   "type": "Video",
+   "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7472620769496449024?compact=1"
+  },
+  {
+   "id": "resize-at-scale",
+   "title": "Resize ads at scale",
+   "keyword": "Batch + Claude resizing",
+   "category": "Ads",
+   "output": "Static ad",
+   "one_liner": "Batch mode and Claude re-crop a whole batch of creatives to every ratio you need.",
+   "you_bring": "A batch of ads + target ratios",
+   "date": "2026-06-11",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Resize-at-scale-with-Pletor-Batch-mode-Claude-37dc9eaadd0d80c88a63c76e57171bd8",
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7470809861015044096/"
+   },
+   "also": null,
+   "image": "img/resize-at-scale.jpg",
+   "origin": "post",
+   "codes": [
+    "F38"
+   ],
+   "type": "Static ad",
+   "watch_url": null
+  },
+  {
+   "id": "batch-catalog",
+   "title": "Shoot a whole catalog with Batch mode",
+   "keyword": "100+ assets in one click",
+   "category": "Fashion",
+   "output": "Photo",
+   "one_liner": "Batch mode with Google Drive and Nano Banana Pro shoots an entire catalog at once.",
+   "you_bring": "Catalog export (Shopify, Airtable or folder)",
+   "date": "2026-06-10",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Intro-to-Batch-feature-376c9eaadd0d8011bb11d15ff1dde167",
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7470399518199488512/"
+   },
+   "also": [
+    {
+     "label": "LinkedIn post · Raphaël Guilhem",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7470028317790834688/"
+    },
+    {
+     "label": "LinkedIn post · Ferdinand Terme",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7468288445392646144/"
+    }
+   ],
+   "image": "img/batch-catalog.jpg",
+   "origin": "post",
+   "codes": [
+    "R40",
+    "R41",
+    "F40"
+   ],
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "meta-ads-batch",
+   "title": "50 Meta ads with Batch mode",
+   "keyword": "10 products × 5 concepts",
+   "category": "Ads",
+   "output": "Static ad",
+   "one_liner": "Crosses 10 products with 5 creative concepts to produce 50 Meta ads in one run.",
+   "you_bring": "10 products + 5 concepts",
+   "date": "2026-06-09",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Meta-ads-machine-with-Pletor-Batch-mode-37ac9eaadd0d80feabbed2747867be79",
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7470080911410147329/"
+   },
+   "also": null,
+   "image": "img/meta-ads-batch.jpg",
+   "origin": "post",
+   "codes": [
+    "F39"
+   ],
+   "type": "Static ad",
+   "watch_url": null
+  },
+  {
+   "id": "sku-video-agent",
+   "title": "A video for every SKU (Pletor + Shopify MCP)",
+   "keyword": "Shopify catalog → PDP videos",
+   "category": "Brand brain & agents",
+   "output": "Agent / skill",
+   "one_liner": "Pletor MCP and Shopify MCP generate a product video for every SKU in your store.",
+   "you_bring": "Shopify store + art direction",
+   "date": "2026-06-02",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/A-practical-playbook-for-MCPs-in-creative-marketing-365c9eaadd0d80ab8c3cf5fd28f35d93",
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7467563225790816257/"
+   },
+   "also": [
+    {
+     "label": "LinkedIn post · Raphaël Guilhem",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7465349077367574528/"
+    }
+   ],
+   "image": "img/sku-video-agent.jpg",
+   "origin": "post",
+   "codes": [
+    "F41",
+    "R42"
+   ],
+   "type": "Agent / skill",
+   "watch_url": null
+  },
+  {
+   "id": "meta-self-improving-ads",
+   "title": "Claude skills + Pletor MCP: self-improving Meta ads",
+   "keyword": "Meta data → better ads",
+   "category": "Ads",
+   "output": "Agent / skill",
+   "one_liner": "Nine Claude skills read your Meta results and brief Pletor on the next round of ads.",
+   "you_bring": "Meta Ads account data",
+   "date": "2026-05-27",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Claude-skills-Pletor-MCP-Meta-self-improving-ads-36dc9eaadd0d80a2b4ebf6c5d5b8df5a",
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7465374134231855105/"
+   },
+   "also": null,
+   "image": "img/meta-self-improving-ads.jpg",
+   "origin": "post",
+   "codes": [
+    "F42"
+   ],
+   "type": "Agent / skill",
+   "watch_url": null
+  },
+  {
+   "id": "mcp-playbook",
+   "title": "A practical playbook for MCPs in creative marketing",
+   "keyword": "MCP for marketers",
+   "category": "Brand brain & agents",
+   "output": "Guide",
+   "one_liner": "Which MCPs to connect and how creative teams use them day to day.",
+   "you_bring": "Claude + Pletor MCP",
+   "date": "2026-05-19",
+   "date_kind": "dm",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/A-practical-playbook-for-MCPs-in-creative-marketing-365c9eaadd0d80ab8c3cf5fd28f35d93",
+   "source": {
+    "label": "Guide shared by Ferdinand Terme",
+    "url": "https://pletor-ai.notion.site/A-practical-playbook-for-MCPs-in-creative-marketing-365c9eaadd0d80ab8c3cf5fd28f35d93"
+   },
+   "image": null,
+   "origin": "guide",
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "branding-kit-agent",
+   "title": "Branding kit agent",
+   "keyword": "Brand kit in one run",
+   "category": "Brand brain & agents",
+   "output": "Agent / skill",
+   "one_liner": "An agent that drafts a full branding kit from your brief.",
+   "you_bring": "Brand brief",
+   "date": "2026-05-18",
+   "date_kind": "dm",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://leads.sh/l/h1u3yxy6jzal/lucy-long-marret",
+   "source": {
+    "label": "Guide shared by Raphaël Guilhem",
+    "url": "https://leads.sh/l/h1u3yxy6jzal/lucy-long-marret"
+   },
+   "image": null,
+   "origin": "guide",
+   "type": "Agent / skill",
+   "watch_url": null
+  },
+  {
+   "id": "animate-statics-seedance2",
+   "title": "Animate static ads with Seedance 2",
+   "keyword": "Static → video ad",
+   "category": "Ads",
+   "output": "Guide",
+   "one_liner": "Animate your static ads with Seedance 2, step by step.",
+   "you_bring": "A static ad",
+   "date": "2026-05-06",
+   "date_kind": "dm",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://leads.sh/l/8a9u1sqskisy/lucy-long-marret",
+   "source": {
+    "label": "Guide shared by Raphaël Guilhem",
+    "url": "https://leads.sh/l/8a9u1sqskisy/lucy-long-marret"
+   },
+   "image": null,
+   "origin": "guide",
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "voice-prompting",
+   "title": "Prompting creative workflows by voice",
+   "keyword": "Talk to your flows",
+   "category": "Brand brain & agents",
+   "output": "Guide",
+   "one_liner": "Drive creative workflows by speaking instead of typing.",
+   "you_bring": "A microphone",
+   "date": "2026-04-23",
+   "date_kind": "dm",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Prompting-Creative-Workflows-by-voice-34bc9eaadd0d80409ffbdc7b92db6526",
+   "source": {
+    "label": "Guide shared by Ferdinand Terme",
+    "url": "https://pletor-ai.notion.site/Prompting-Creative-Workflows-by-voice-34bc9eaadd0d80409ffbdc7b92db6526"
+   },
+   "image": null,
+   "origin": "guide",
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "seedance-guide",
+   "title": "Seedance guide",
+   "keyword": "Seedance basics",
+   "category": "Video",
+   "output": "Guide",
+   "one_liner": "Prompts and settings to get good results from Seedance.",
+   "you_bring": "A shot idea",
+   "date": "2026-04-21",
+   "date_kind": "dm",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://leads.sh/l/kay6c3nnx6cb/lucy-long-marret",
+   "source": {
+    "label": "Guide shared by Raphaël Guilhem",
+    "url": "https://leads.sh/l/kay6c3nnx6cb/lucy-long-marret"
+   },
+   "image": null,
+   "origin": "guide",
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "seedance-2-ugc",
+   "title": "Seedance 2 × UGC",
+   "keyword": "UGC with Seedance 2",
+   "category": "UGC",
+   "output": "Guide",
+   "one_liner": "How to get natural UGC performances out of Seedance 2.",
+   "you_bring": "Product + persona",
+   "date": "2026-04-17",
+   "date_kind": "dm",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Seedance-2-x-UGC-3-343c9eaadd0d80ffb335d64d0088fc41",
+   "source": {
+    "label": "Guide shared by Ferdinand Terme",
+    "url": "https://pletor-ai.notion.site/Seedance-2-x-UGC-3-343c9eaadd0d80ffb335d64d0088fc41"
+   },
+   "image": null,
+   "origin": "guide",
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "studio-skills-claude",
+   "title": "Studio skills + Claude setup",
+   "keyword": "Your AI studio, set up",
+   "category": "Brand brain & agents",
+   "output": "Guide",
+   "one_liner": "How to set up Claude with Pletor studio skills.",
+   "you_bring": "Claude account",
+   "date": "2026-04-15",
+   "date_kind": "dm",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://leads.sh/l/17aoj1d34603/lucy-long-marret",
+   "source": {
+    "label": "Guide shared by Raphaël Guilhem",
+    "url": "https://leads.sh/l/17aoj1d34603/lucy-long-marret"
+   },
+   "image": null,
+   "origin": "guide",
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "claude-skills-creativity",
+   "title": "14 Claude Code skills for creativity",
+   "keyword": "14 ready skills",
+   "category": "Brand brain & agents",
+   "output": "Guide",
+   "one_liner": "Fourteen Claude skills for creative work, ready to install.",
+   "you_bring": "Claude Code",
+   "date": "2026-04-09",
+   "date_kind": "dm",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/14-Claude-Skills-for-creativity-33dc9eaadd0d806a9965e214ef5529fb",
+   "source": {
+    "label": "Guide shared by Ferdinand Terme",
+    "url": "https://pletor-ai.notion.site/14-Claude-Skills-for-creativity-33dc9eaadd0d806a9965e214ef5529fb"
+   },
+   "image": null,
+   "origin": "guide",
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "build-campaign-scratch",
+   "title": "Build a marketing campaign from scratch",
+   "keyword": "Brief → campaign",
+   "category": "Ads",
+   "output": "Guide",
+   "one_liner": "A step-by-step method to build a full campaign with AI from an empty page.",
+   "you_bring": "A product + a goal",
+   "date": "2026-04-09",
+   "date_kind": "dm",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://leads.sh/l/ajuvmbjav1ua/lucy-long-marret",
+   "source": {
+    "label": "Guide shared by Raphaël Guilhem",
+    "url": "https://leads.sh/l/ajuvmbjav1ua/lucy-long-marret"
+   },
+   "image": null,
+   "origin": "guide",
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "claude-code-meta-machine",
+   "title": "Claude Code × Pletor: Meta ads machine",
+   "keyword": "Claude Code drives the ads",
+   "category": "Ads",
+   "output": "Guide",
+   "one_liner": "Set up Claude Code to brief Pletor and produce Meta ads on demand.",
+   "you_bring": "Claude Code + Pletor account",
+   "date": "2026-03-31",
+   "date_kind": "dm",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/Claude-Code-x-Pletor-Meta-Ads-Machine-334c9eaadd0d80df919fd72535f900a5",
+   "source": {
+    "label": "Guide shared by Ferdinand Terme",
+    "url": "https://pletor-ai.notion.site/Claude-Code-x-Pletor-Meta-Ads-Machine-334c9eaadd0d80df919fd72535f900a5"
+   },
+   "image": null,
+   "origin": "guide",
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "ai-workflow-builder",
+   "title": "AI-assisted workflow builder",
+   "keyword": "Describe it, get the flow",
+   "category": "Brand brain & agents",
+   "output": "Guide",
+   "one_liner": "Build Pletor workflows by describing them in plain words.",
+   "you_bring": "A description of what you need",
+   "date": "2026-03-26",
+   "date_kind": "dm",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/AI-assisted-workflow-builder-32fc9eaadd0d80ceabe4f6e3b5b7648d",
+   "source": {
+    "label": "Guide shared by Ferdinand Terme",
+    "url": "https://pletor-ai.notion.site/AI-assisted-workflow-builder-32fc9eaadd0d80ceabe4f6e3b5b7648d"
+   },
+   "image": null,
+   "origin": "guide",
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "meta-ads-generator-raphael",
+   "title": "Meta ads generator",
+   "keyword": "Product → Meta ads",
+   "category": "Ads",
+   "output": "Guide",
+   "one_liner": "A ready Meta ad generator with its guide.",
+   "you_bring": "Product photo",
+   "date": "2026-03-18",
+   "date_kind": "dm",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://leads.sh/l/25tm2zpynfm5/lucy-long-marret",
+   "source": {
+    "label": "Guide shared by Raphaël Guilhem",
+    "url": "https://leads.sh/l/25tm2zpynfm5/lucy-long-marret"
+   },
+   "image": null,
+   "origin": "guide",
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "ugc-fintech",
+   "title": "UGC workflow for fintech",
+   "keyword": "Fintech UGC template",
+   "category": "UGC",
+   "output": "Video",
+   "one_liner": "A ready UGC template for finance and fintech apps.",
+   "you_bring": "App + persona",
+   "date": "2026-02-26",
+   "date_kind": "dm",
+   "generation": "old",
+   "flow_url": "https://api.pletor.ai/s/39bc5bbb-472e-49f1-b867-4941c6a990f2",
+   "guide_url": null,
+   "source": {
+    "label": "Guide shared by Ferdinand Terme",
+    "url": "https://api.pletor.ai/s/39bc5bbb-472e-49f1-b867-4941c6a990f2"
+   },
+   "image": null,
+   "origin": "guide",
+   "type": "Video",
+   "watch_url": null
+  },
+  {
+   "id": "furniture-lifestyle",
+   "title": "Furniture lifestyle shots",
+   "keyword": "Lifestyle scenes",
+   "category": "Furniture",
+   "output": "Photo + video",
+   "one_liner": "Your piece placed in lived-in scenes with people, light and a story.",
+   "you_bring": "Furniture packshot",
+   "date": "2026-02-23",
+   "date_kind": "dm",
+   "generation": "old",
+   "flow_url": "https://api.pletor.ai/s/c653e7ba-fe17-42c2-ade3-115f3f254844",
+   "guide_url": "https://pletor-ai.notion.site/Lifestyle-furniture-videos-310c9eaadd0d80d9baf2e50af29870d5",
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/furniture-lifestyle.jpg",
+   "origin": "template",
+   "type": "Photo + video",
+   "watch_url": null
+  },
+  {
+   "id": "ugc-mobile-app",
+   "title": "UGC video for a mobile app",
+   "keyword": "App UGC video",
+   "category": "UGC",
+   "output": "Video",
+   "one_liner": "A creator-style clip of someone showing your app on their phone.",
+   "you_bring": "App screens + persona",
+   "date": "2026-02-19",
+   "date_kind": "dm",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/bfe2ec5a-25b0-496c-a4fa-61b12404a169",
+   "guide_url": "https://pletor-ai.notion.site/Create-UGC-videos-for-mobile-gaming-30cc9eaadd0d8039a839e1129e9c06b3",
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/ugc-mobile-app.jpg",
+   "origin": "template",
+   "type": "Video",
+   "watch_url": null
+  },
+  {
+   "id": "fashion-photographer",
+   "title": "Fashion photographer",
+   "keyword": "1 garment → editorial shots",
+   "category": "Fashion",
+   "output": "Photo",
+   "one_liner": "Upload a garment and a short brief; the agent writes the shot and returns a consistent set of fashion photos.",
+   "you_bring": "Garment photo + one-line brief",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/1ac467bd-1a82-48cf-95ba-b1acf3bb692f",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/fashion-photographer.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "fashion-google-drive",
+   "title": "Catalog shoot from Google Drive",
+   "keyword": "Drive in → Drive out",
+   "category": "Fashion",
+   "output": "Photo",
+   "one_liner": "Reads product photos from a Google Drive folder and writes the finished shots back to Drive.",
+   "you_bring": "Google Drive folder of products",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/7a86ad5f-b77d-4b79-a354-5eaaf417d18a",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/fashion-google-drive.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "fashion-models-variations",
+   "title": "Model variations",
+   "keyword": "Same look, new faces",
+   "category": "Fashion",
+   "output": "Photo",
+   "one_liner": "Keep the outfit and the scene, swap the model to test casting or cover more audiences.",
+   "you_bring": "Fashion photo + casting notes",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://api.pletor.ai/s/09581d06-1db1-492e-857f-f28ad6773080",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/fashion-models-variations.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "fashion-realistic-packshots",
+   "title": "Realistic fashion packshots",
+   "keyword": "Clean e-com packshot",
+   "category": "Fashion",
+   "output": "Photo",
+   "one_liner": "Turns a phone photo of a garment into a clean, true-to-detail e-commerce packshot.",
+   "you_bring": "Phone photo of the garment",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://api.pletor.ai/s/d6a4e95f-dee3-4096-989e-d8f4d01da7d9",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/fashion-realistic-packshots.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "fashion-meta-ads",
+   "title": "Fashion Meta ads",
+   "keyword": "Flat-lay → ad set",
+   "category": "Fashion",
+   "output": "Static ad",
+   "one_liner": "Product flat-lays and campaign shots laid out as ready-to-test Meta ad creatives.",
+   "you_bring": "Product photos + offer",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://api.pletor.ai/s/901fb29e-101a-4b81-b0c1-e1f2fcb03e29",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/fashion-meta-ads.jpg",
+   "origin": "template",
+   "type": "Static ad",
+   "watch_url": null
+  },
+  {
+   "id": "fashion-supermarket",
+   "title": "Supermarket photoshoot",
+   "keyword": "Fisheye street-style shoot",
+   "category": "Fashion",
+   "output": "Photo",
+   "one_liner": "A playful supermarket shoot with fisheye angles, the kind of set that is costly to book for real.",
+   "you_bring": "Outfit + model reference",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://go.pletor.ai/Supermarket",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/fashion-supermarket.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "fashion-on-brand-photo",
+   "title": "On-brand photo",
+   "keyword": "Your art direction, every shot",
+   "category": "Fashion",
+   "output": "Photo",
+   "one_liner": "Generates new photos that follow your brand references for light, framing and mood.",
+   "you_bring": "Brand reference images + product",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://api.pletor.ai/s/56bd654a-403b-424d-8999-017e94d56176",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/fashion-on-brand-photo.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "ads-amazon-listing",
+   "title": "Amazon listing images",
+   "keyword": "Full listing image set",
+   "category": "Ads",
+   "output": "Static ad",
+   "one_liner": "The full set of Amazon listing images: hero, benefits, lifestyle and infographic slots.",
+   "you_bring": "Product photo + listing copy",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://go.pletor.ai/newads",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/ads-amazon-listing.jpg",
+   "origin": "template",
+   "type": "Static ad",
+   "watch_url": null
+  },
+  {
+   "id": "ads-meta-generator",
+   "title": "Food & beverage Meta ads",
+   "keyword": "Food product → Meta ads",
+   "category": "Ads",
+   "output": "Static ad",
+   "one_liner": "Seasonal, appetising Meta ad visuals for food and drink products.",
+   "you_bring": "Food packshot + season or offer",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/6d8aa171-5513-4ce9-afbc-39ff3252ee7c",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/ads-meta-generator.jpg",
+   "origin": "template",
+   "type": "Static ad",
+   "watch_url": null
+  },
+  {
+   "id": "ads-creatives-resizer",
+   "title": "Ad creatives resizer",
+   "keyword": "1 ad → all formats",
+   "category": "Ads",
+   "output": "Static ad",
+   "one_liner": "Re-composes one creative into every placement format without stretching the layout.",
+   "you_bring": "One finished ad",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://api.pletor.ai/s/a9223d5f-1b93-4520-8b92-5cf5d3282c12",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/ads-creatives-resizer.jpg",
+   "origin": "template",
+   "type": "Static ad",
+   "watch_url": null
+  },
+  {
+   "id": "ads-static-animator",
+   "title": "Static ad animator",
+   "keyword": "Static → motion ad",
+   "category": "Ads",
+   "output": "Video",
+   "one_liner": "Brings a static ad to life as a short motion ad, keeping the layout and text.",
+   "you_bring": "A static ad",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://api.pletor.ai/s/4d2830df-14c1-4262-b364-7b71226d4c5f",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/ads-static-animator.jpg",
+   "origin": "template",
+   "type": "Video",
+   "watch_url": null
+  },
+  {
+   "id": "ads-timeline-benefit",
+   "title": "Timeline benefit ads",
+   "keyword": "Day 1 → week 2 → month 1",
+   "category": "Ads",
+   "output": "Static ad",
+   "one_liner": "The “what happens after day 1, week 2, month 1” ad format, built around your product.",
+   "you_bring": "Product photo + benefit timeline",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://api.pletor.ai/s/86ec22b9-d680-421c-a7b6-3c724a6dc2d3",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/ads-timeline-benefit.jpg",
+   "origin": "template",
+   "type": "Static ad",
+   "watch_url": null
+  },
+  {
+   "id": "creative-consistent-illustrations",
+   "title": "Consistent illustrations",
+   "keyword": "Same character, every scene",
+   "category": "Creative",
+   "output": "Illustration",
+   "one_liner": "One character drawn the same way across every scene of a campaign.",
+   "you_bring": "Character reference + scene list",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://api.pletor.ai/s/fb84e964-b74d-430a-af2e-712e65e4f99a",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/creative-consistent-illustrations.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "creative-pixar-ads",
+   "title": "Pixar-style product ads",
+   "keyword": "Your product as a 3D character",
+   "category": "Creative",
+   "output": "Photo + video",
+   "one_liner": "Turns a packshot into a friendly 3D animated character for playful ads.",
+   "you_bring": "Product packshot",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://go.pletor.ai/PixarLK",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/creative-pixar-ads.jpg",
+   "origin": "template",
+   "type": "Photo + video",
+   "watch_url": null
+  },
+  {
+   "id": "creative-camera-angle",
+   "title": "Camera angle variation",
+   "keyword": "New angles from 1 photo",
+   "category": "Creative",
+   "output": "Photo",
+   "one_liner": "Re-shoots one image from new camera angles while keeping subject and set.",
+   "you_bring": "One photo",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://api.pletor.ai/s/19f9f4a4-06ed-414d-8db0-42983e5ba789",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/creative-camera-angle.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "creative-360-product",
+   "title": "360° product video",
+   "keyword": "Turntable product video",
+   "category": "Creative",
+   "output": "Video",
+   "one_liner": "A smooth turntable video of your product from a single packshot.",
+   "you_bring": "Product packshot",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://api.pletor.ai/s/5d47bbca-c5e3-47f8-9c24-eb0424c3752c",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/creative-360-product.jpg",
+   "origin": "template",
+   "type": "Video",
+   "watch_url": null
+  },
+  {
+   "id": "creative-smooth-rotation",
+   "title": "Smooth camera rotation",
+   "keyword": "Orbit shot of any scene",
+   "category": "Creative",
+   "output": "Video",
+   "one_liner": "An orbiting camera move around a set or product, from a still image.",
+   "you_bring": "One scene image",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://api.pletor.ai/s/91c5f373-a9c6-46e0-8bc5-0cb2d453d8d7",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/creative-smooth-rotation.jpg",
+   "origin": "template",
+   "type": "Video",
+   "watch_url": null
+  },
+  {
+   "id": "beauty-bundles",
+   "title": "Beauty product bundles",
+   "keyword": "Bundle hero shot",
+   "category": "Beauty & accessories",
+   "output": "Photo",
+   "one_liner": "Several products styled together as one bundle hero image.",
+   "you_bring": "Packshots of each product",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://api.pletor.ai/s/4e570098-b07a-4585-b422-839eda845b3a",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/beauty-bundles.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "beauty-storyboard-video",
+   "title": "Long-form video with a storyboard",
+   "keyword": "Storyboard → long video",
+   "category": "Beauty & accessories",
+   "output": "Video",
+   "one_liner": "Plans a storyboard first, then generates each shot for a longer, coherent product film.",
+   "you_bring": "Product + story idea",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://go.pletor.ai/seedboard",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/beauty-storyboard-video.jpg",
+   "origin": "template",
+   "type": "Video",
+   "watch_url": null
+  },
+  {
+   "id": "beauty-campaign-scratch",
+   "title": "Product campaign from scratch",
+   "keyword": "Packshot → full campaign",
+   "category": "Beauty & accessories",
+   "output": "Photo",
+   "one_liner": "Builds casting, set and shots for an accessories campaign starting from a single packshot.",
+   "you_bring": "Product packshot + brand mood",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://go.pletor.ai/RGUcampaign",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/beauty-campaign-scratch.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "beauty-eyewear-campaign",
+   "title": "Eyewear campaign",
+   "keyword": "Close-up eyewear portraits",
+   "category": "Beauty & accessories",
+   "output": "Photo",
+   "one_liner": "High-end close-up portraits that put the frames centre stage.",
+   "you_bring": "Eyewear packshot",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://api.pletor.ai/s/c5f3d353-a31e-427e-806e-92c539511df2",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/beauty-eyewear-campaign.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "beauty-carousel-ads",
+   "title": "Beauty carousel ads",
+   "keyword": "Swipeable beauty carousel",
+   "category": "Beauty & accessories",
+   "output": "Static ad",
+   "one_liner": "A swipeable carousel of beauty visuals with bold headline slides.",
+   "you_bring": "Product photo + headline ideas",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://api.pletor.ai/s/f7b9634a-f85d-4c8b-a805-97847ab1889e",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/beauty-carousel-ads.jpg",
+   "origin": "template",
+   "type": "Static ad",
+   "watch_url": null
+  },
+  {
+   "id": "beauty-cosmetics-ugc",
+   "title": "Cosmetics UGC shots",
+   "keyword": "Bathroom-shelf UGC photos",
+   "category": "Beauty & accessories",
+   "output": "Photo",
+   "one_liner": "Natural, phone-style photos of your cosmetics in real bathrooms and routines.",
+   "you_bring": "Cosmetics packshot",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://api.pletor.ai/s/12719009-0d64-4260-82c0-45fd6237a92d",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/beauty-cosmetics-ugc.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "ugc-product-video",
+   "title": "UGC product video",
+   "keyword": "Creator holds your product",
+   "category": "UGC",
+   "output": "Video",
+   "one_liner": "A creator holding and reviewing your product, filmed like a real phone video.",
+   "you_bring": "Product photo + persona",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/c4715707-0afe-4699-abb5-936bfa308f2d",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/ugc-product-video.jpg",
+   "origin": "template",
+   "type": "Video",
+   "watch_url": null
+  },
+  {
+   "id": "ugc-custom-voice",
+   "title": "UGC with a custom voice",
+   "keyword": "ElevenLabs voice on UGC",
+   "category": "UGC",
+   "output": "Video",
+   "one_liner": "Adds an ElevenLabs custom voice so every UGC clip sounds like the same creator.",
+   "you_bring": "Script + voice sample",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://api.pletor.ai/s/68c8c29b-2f63-4a7d-ac13-dcb0c4bf3b2e",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/ugc-custom-voice.jpg",
+   "origin": "template",
+   "type": "Video",
+   "watch_url": null
+  },
+  {
+   "id": "ugc-long-form-service",
+   "title": "Long-form UGC for service brands",
+   "keyword": "Subtitles + B-roll included",
+   "category": "UGC",
+   "output": "Video",
+   "one_liner": "A longer UGC ad for a service, with burned-in subtitles and B-roll cutaways.",
+   "you_bring": "Service brief + script",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/ugc-long-form-service.jpg",
+   "origin": "template",
+   "type": "Video",
+   "watch_url": null
+  },
+  {
+   "id": "furniture-ads-generator",
+   "title": "Furniture ads generator",
+   "keyword": "Product → branded ad",
+   "category": "Furniture",
+   "output": "Static ad",
+   "one_liner": "Branded furniture ads with headline, logo and an interior set around the piece.",
+   "you_bring": "Furniture packshot + logo + headline",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://api.pletor.ai/s/e15c1f65-264b-43fa-b0bc-d2d6d43e8adc",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/furniture-ads-generator.jpg",
+   "origin": "template",
+   "type": "Static ad",
+   "watch_url": null
+  },
+  {
+   "id": "furniture-dream-house",
+   "title": "Design a dream house from scratch",
+   "keyword": "Interior concept from a brief",
+   "category": "Furniture",
+   "output": "Photo",
+   "one_liner": "Generates a full interior concept, room by room, from a written brief.",
+   "you_bring": "Style brief + room list",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/7c646c9e-8e74-483a-b8e9-b7ff75db56bc",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/furniture-dream-house.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "realestate-video-tour",
+   "title": "Apartment video tour",
+   "keyword": "Agent-led listing video",
+   "category": "Real estate",
+   "output": "Video",
+   "one_liner": "An agent presenting the apartment on camera, walking through the listing.",
+   "you_bring": "Listing photos + agent photo",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/a9837b6f-53d9-4aea-b647-97aed6ad287e",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/realestate-video-tour.jpg",
+   "origin": "template",
+   "type": "Video",
+   "watch_url": null
+  },
+  {
+   "id": "realestate-photographer",
+   "title": "AI real-estate photographer",
+   "keyword": "Bright, staged listing photos",
+   "category": "Real estate",
+   "output": "Photo",
+   "one_liner": "Turns flat listing photos into bright, staged, magazine-style interiors.",
+   "you_bring": "Listing photos",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/789d231c-f84f-4ef5-b75f-c897ce7ccb16",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/realestate-photographer.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "realestate-lifestyle",
+   "title": "Real-estate lifestyle photos",
+   "keyword": "People living in the space",
+   "category": "Real estate",
+   "output": "Photo",
+   "one_liner": "Adds people and daily life to empty listing rooms so buyers picture themselves there.",
+   "you_bring": "Listing photos",
+   "date": "2026-02-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/97c9d66a-674a-47c0-b0fb-92a9c5b7d217",
+   "guide_url": null,
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/realestate-lifestyle.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "beauty-jewellery-video",
+   "title": "High-end jewellery video",
+   "keyword": "Macro jewellery film",
+   "category": "Beauty & accessories",
+   "output": "Video",
+   "one_liner": "Macro, luxury-light video shots of rings and jewellery, made with Kling 3.0.",
+   "you_bring": "Jewellery packshot",
+   "date": "2026-02-12",
+   "date_kind": "dm",
+   "generation": "old",
+   "flow_url": "https://api.pletor.ai/s/1316239a-f9a2-4370-bcdd-dd29178919ac",
+   "guide_url": "https://pletor-ai.notion.site/Kling-3-0-Pletor-high-end-videos-for-jewelry-305c9eaadd0d8057b7effe13ca70477b",
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/beauty-jewellery-video.jpg",
+   "origin": "template",
+   "type": "Video",
+   "watch_url": null
+  },
+  {
+   "id": "kling-3-prompting",
+   "title": "The complete Kling 3.0 prompting guide",
+   "keyword": "Kling 3.0 prompts",
+   "category": "Video",
+   "output": "Guide",
+   "one_liner": "How to prompt Kling 3.0 for camera, motion and consistency.",
+   "you_bring": "A shot idea",
+   "date": "2026-02-10",
+   "date_kind": "dm",
+   "generation": "old",
+   "flow_url": null,
+   "guide_url": "https://pletor-ai.notion.site/the-complete-kling-3-0-prompting-guide",
+   "source": {
+    "label": "Guide shared by Ferdinand Terme",
+    "url": "https://pletor-ai.notion.site/the-complete-kling-3-0-prompting-guide"
+   },
+   "image": null,
+   "origin": "guide",
+   "type": "Guide & resources",
+   "watch_url": null
+  },
+  {
+   "id": "ugc-long-form-product",
+   "title": "Long-form UGC product ad (30 s+)",
+   "keyword": "30-second UGC ad",
+   "category": "UGC",
+   "output": "Video",
+   "one_liner": "Chains several shots so a UGC product ad runs past 30 seconds without breaking character.",
+   "you_bring": "Product + script",
+   "date": "2026-01-08",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/e09f6f31-be75-4795-ba27-37de61193e90",
+   "guide_url": "https://pletor-ai.notion.site/make-a-long-form-ugc-video-with-ai",
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/posts/ferdinandterme_everybody-talks-about-ai-ugc-but-nobody-ugcPost-7415009105540763648-5kzx/"
+   },
+   "image": "img/ugc-long-form-product.jpg",
+   "origin": "template",
+   "type": "Video",
+   "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7415009105540763648?compact=1"
+  },
+  {
+   "id": "fashion-balenciaga-metro",
+   "title": "Fake Balenciaga metro campaign",
+   "keyword": "Brief → stills → videos",
+   "category": "Fashion",
+   "output": "Photo + video",
+   "one_liner": "A full learning template: creative brief, model casting, product placement, eight variations and campaign videos.",
+   "you_bring": "Packshots + moodboard + creative brief",
+   "date": "2026-01-07",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/70e0c14d-1f33-42d6-8fc9-7895736089b5",
+   "guide_url": "https://pletor-ai.notion.site/fashion-campaign-with-ai",
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/posts/raphael-guilhem_i-turned-a-70k-balenciaga-fashion-campaign-ugcPost-7414585003130429440-UYNG/"
+   },
+   "image": "img/fashion-balenciaga-metro.jpg",
+   "origin": "template",
+   "type": "Photo + video",
+   "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7414585003130429440?compact=1"
+  },
+  {
+   "id": "fashion-editorial-campaign",
+   "title": "Advanced editorial fashion campaign",
+   "keyword": "Full campaign: stills + 4 videos",
+   "category": "Fashion",
+   "output": "Photo + video",
+   "one_liner": "From a moodboard and two products to a key visual, eight shot variations and four campaign videos.",
+   "you_bring": "Moodboard + 2 product packshots + model brief",
+   "date": "2025-12-20",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/8aebc1ac-1877-4856-af53-7a9a049f6d9d",
+   "guide_url": "https://pletor-ai.notion.site/Fashion-campaign-with-AI-2d9c9eaadd0d80cfa5c6e6d4a73351d1",
+   "source": {
+    "label": "Nano Influencer resources board",
+    "url": "https://www.figma.com/board/JCXTkHrEdFJjFLu00e6OMh/Nano-Influencer-RESSOURCES"
+   },
+   "image": null,
+   "origin": "template",
+   "type": "Photo + video",
+   "watch_url": null
+  },
+  {
+   "id": "fashion-viral-photoshoot",
+   "title": "Viral photoshoot: angles + social videos",
+   "keyword": "Multi-angle shoot + reels",
+   "category": "Fashion",
+   "output": "Photo + video",
+   "one_liner": "One look shot from several angles, then animated into short videos for social.",
+   "you_bring": "Outfit photo + model reference",
+   "date": "2025-12-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/01fc7b7b-fac7-44cb-9d19-8488958a12f4",
+   "guide_url": "https://pletor-ai.notion.site/Grandma-campaign-2cdc9eaadd0d803fa2d3ec9461ca5ee7",
+   "source": {
+    "label": "Nano Influencer resources board",
+    "url": "https://www.figma.com/board/JCXTkHrEdFJjFLu00e6OMh/Nano-Influencer-RESSOURCES"
+   },
+   "image": "img/fashion-viral-photoshoot.jpg",
+   "origin": "template",
+   "type": "Photo + video",
+   "watch_url": null
+  },
+  {
+   "id": "fashion-cool-campaign",
+   "title": "Cool fashion campaign",
+   "keyword": "Street campaign from 1 look",
+   "category": "Fashion",
+   "output": "Photo + video",
+   "one_liner": "A street-style campaign built around one look, with stills and motion.",
+   "you_bring": "Outfit photo + mood references",
+   "date": "2025-12-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/fb5452e7-944b-45da-97dd-c2e6993e4721",
+   "guide_url": null,
+   "source": {
+    "label": "Nano Influencer resources board",
+    "url": "https://www.figma.com/board/JCXTkHrEdFJjFLu00e6OMh/Nano-Influencer-RESSOURCES"
+   },
+   "image": null,
+   "origin": "template",
+   "type": "Photo + video",
+   "watch_url": null
+  },
+  {
+   "id": "ads-clone-winning",
+   "title": "Clone winning ads",
+   "keyword": "Winning ad → your version",
+   "category": "Ads",
+   "output": "Static ad",
+   "one_liner": "Take an ad layout that already performs and rebuild it around your own product.",
+   "you_bring": "A winning ad + your product photo",
+   "date": "2025-12-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/9b10ae03-3ac2-40ae-9726-7368f7149433",
+   "guide_url": null,
+   "source": {
+    "label": "Nano Influencer resources board",
+    "url": "https://www.figma.com/board/JCXTkHrEdFJjFLu00e6OMh/Nano-Influencer-RESSOURCES"
+   },
+   "image": "img/ads-clone-winning.jpg",
+   "origin": "template",
+   "type": "Static ad",
+   "watch_url": null
+  },
+  {
+   "id": "ads-replicate-competitor",
+   "title": "Replicate a competitor’s ad",
+   "keyword": "Competitor concept → your product",
+   "category": "Ads",
+   "output": "Static ad",
+   "one_liner": "Keep the concept of a competitor’s best ad, swap in your product and brand look.",
+   "you_bring": "Competitor ad + your packshot",
+   "date": "2025-12-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/adb496a6-ca30-4841-b368-a86fe878309d",
+   "guide_url": null,
+   "source": {
+    "label": "Nano Influencer resources board",
+    "url": "https://www.figma.com/board/JCXTkHrEdFJjFLu00e6OMh/Nano-Influencer-RESSOURCES"
+   },
+   "image": "img/ads-replicate-competitor.jpg",
+   "origin": "template",
+   "type": "Static ad",
+   "watch_url": null
+  },
+  {
+   "id": "ads-product-static",
+   "title": "Product static ads",
+   "keyword": "1 packshot → promo statics",
+   "category": "Ads",
+   "output": "Static ad",
+   "one_liner": "One product photo turned into a set of promotional statics with claims and offer.",
+   "you_bring": "Product photo + key claims",
+   "date": "2025-12-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/8653b171-b09c-414c-a931-b2a870f8edf6",
+   "guide_url": null,
+   "source": {
+    "label": "Nano Influencer resources board",
+    "url": "https://www.figma.com/board/JCXTkHrEdFJjFLu00e6OMh/Nano-Influencer-RESSOURCES"
+   },
+   "image": "img/ads-product-static.jpg",
+   "origin": "template",
+   "type": "Static ad",
+   "watch_url": null
+  },
+  {
+   "id": "ads-localization",
+   "title": "Ads localization + resizer",
+   "keyword": "1 ad → every market & size",
+   "category": "Ads",
+   "output": "Static ad",
+   "one_liner": "Translates an ad into new languages and re-crops it for every placement in one pass.",
+   "you_bring": "Finished ad + target languages",
+   "date": "2025-12-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/ff719148-6f66-43d4-b3b4-74c00eda6574",
+   "guide_url": "https://pletor-ai.notion.site/ads-localizations-with-ai-",
+   "source": {
+    "label": "Nano Influencer resources board",
+    "url": "https://www.figma.com/board/JCXTkHrEdFJjFLu00e6OMh/Nano-Influencer-RESSOURCES"
+   },
+   "image": "img/ads-localization.jpg",
+   "origin": "template",
+   "type": "Static ad",
+   "watch_url": null
+  },
+  {
+   "id": "ads-amazon-generator",
+   "title": "Amazon ad creatives",
+   "keyword": "Comparison-style Amazon ads",
+   "category": "Ads",
+   "output": "Static ad",
+   "one_liner": "Benefit and comparison creatives sized for Amazon placements, from one product shot.",
+   "you_bring": "Product photo + 3 key benefits",
+   "date": "2025-12-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/f78910d2-e94f-4c38-8edd-83df3d7c85c7",
+   "guide_url": "https://pletor-ai.notion.site/make-amazon-ad-creatives-with-ai",
+   "source": {
+    "label": "Nano Influencer resources board",
+    "url": "https://www.figma.com/board/JCXTkHrEdFJjFLu00e6OMh/Nano-Influencer-RESSOURCES"
+   },
+   "image": "img/ads-amazon-generator.jpg",
+   "origin": "template",
+   "type": "Static ad",
+   "watch_url": null
+  },
+  {
+   "id": "creative-character-story",
+   "title": "Character story video",
+   "keyword": "Mascot short film",
+   "category": "Creative",
+   "output": "Video",
+   "one_liner": "A mascot story told in a short animated film, shot by shot.",
+   "you_bring": "Character + story outline",
+   "date": "2025-12-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/93d4c18a-13fc-42f6-aaad-3ab90fff0914",
+   "guide_url": null,
+   "source": {
+    "label": "Nano Influencer resources board",
+    "url": "https://www.figma.com/board/JCXTkHrEdFJjFLu00e6OMh/Nano-Influencer-RESSOURCES"
+   },
+   "image": "img/creative-character-story.jpg",
+   "origin": "template",
+   "type": "Video",
+   "watch_url": null
+  },
+  {
+   "id": "creative-moodboard",
+   "title": "Moodboard generator",
+   "keyword": "Brief → moodboard",
+   "category": "Creative",
+   "output": "Moodboard",
+   "one_liner": "A coherent moodboard from a written brief, before anything is shot.",
+   "you_bring": "Creative brief",
+   "date": "2025-12-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/3f2d6604-b677-4c5a-aef8-4070f8d4456e",
+   "guide_url": null,
+   "source": {
+    "label": "Nano Influencer resources board",
+    "url": "https://www.figma.com/board/JCXTkHrEdFJjFLu00e6OMh/Nano-Influencer-RESSOURCES"
+   },
+   "image": "img/creative-moodboard.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "ugc-easiest",
+   "title": "The easiest UGC template",
+   "keyword": "Selfie UGC in 3 nodes",
+   "category": "UGC",
+   "output": "Video",
+   "one_liner": "The simplest possible UGC flow: one persona, one line, one selfie video.",
+   "you_bring": "Persona + one line of script",
+   "date": "2025-12-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/2b6536ee-47c4-4606-93bc-7084656781e4",
+   "guide_url": null,
+   "source": {
+    "label": "Nano Influencer resources board",
+    "url": "https://www.figma.com/board/JCXTkHrEdFJjFLu00e6OMh/Nano-Influencer-RESSOURCES"
+   },
+   "image": "img/ugc-easiest.jpg",
+   "origin": "template",
+   "type": "Video",
+   "watch_url": null
+  },
+  {
+   "id": "ugc-cool-campaign",
+   "title": "UGC campaign from an image reference",
+   "keyword": "Copy a vibe, keep your product",
+   "category": "UGC",
+   "output": "Photo + video",
+   "one_liner": "Matches the look of a reference image to build a lifestyle UGC campaign.",
+   "you_bring": "Reference image + product",
+   "date": "2025-12-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/bb75a2de-e133-479a-8697-e23ea64634a9",
+   "guide_url": null,
+   "source": {
+    "label": "Nano Influencer resources board",
+    "url": "https://www.figma.com/board/JCXTkHrEdFJjFLu00e6OMh/Nano-Influencer-RESSOURCES"
+   },
+   "image": "img/ugc-cool-campaign.jpg",
+   "origin": "template",
+   "type": "Photo + video",
+   "watch_url": null
+  },
+  {
+   "id": "furniture-high-control",
+   "title": "High-control product shot",
+   "keyword": "Hero product shot",
+   "category": "Furniture",
+   "output": "Photo",
+   "one_liner": "Exact control over set, angle and light for a hero shot of one piece.",
+   "you_bring": "Furniture packshot + room brief",
+   "date": "2025-12-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/ddac35c1-6100-40ad-a037-05650239b87a",
+   "guide_url": null,
+   "source": {
+    "label": "Nano Influencer resources board",
+    "url": "https://www.figma.com/board/JCXTkHrEdFJjFLu00e6OMh/Nano-Influencer-RESSOURCES"
+   },
+   "image": "img/furniture-high-control.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "furniture-catalog-loop",
+   "title": "50+ furniture catalog shots",
+   "keyword": "Loop mode: whole range",
+   "category": "Furniture",
+   "output": "Photo",
+   "one_liner": "Shoots every piece of a furniture range in matching rooms, in one loop run.",
+   "you_bring": "Folder of furniture packshots",
+   "date": "2025-12-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/750cf0dd-5c82-47f3-9bdd-a935544731b8",
+   "guide_url": null,
+   "source": {
+    "label": "Nano Influencer resources board",
+    "url": "https://www.figma.com/board/JCXTkHrEdFJjFLu00e6OMh/Nano-Influencer-RESSOURCES"
+   },
+   "image": "img/furniture-catalog-loop.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "fashion-photoshoot-website",
+   "title": "Studio photoshoot for your website",
+   "keyword": "PDP photo + video",
+   "category": "Fashion",
+   "output": "Photo + video",
+   "one_liner": "Clean studio photos and a short video of a model wearing your piece, ready for product pages.",
+   "you_bring": "Garment packshot + model reference",
+   "date": "2025-12-10",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/4651b77d-fbc6-43bf-b858-2495a2aaf15b",
+   "guide_url": "https://pletor-ai.notion.site/Fashion-Studio-campaign-2c8c9eaadd0d8017b9c2e8142888bef9",
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/posts/raphael-guilhem_youre-20-minutes-away-from-turning-one-model-ugcPost-7404670000722124800-n3PS/"
+   },
+   "image": "img/fashion-photoshoot-website.jpg",
+   "origin": "template",
+   "type": "Photo + video",
+   "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7404670000722124800?compact=1"
+  },
+  {
+   "id": "creative-photoshop-video",
+   "title": "“Photoshop” a video",
+   "keyword": "Swap the character in any clip",
+   "category": "Creative",
+   "output": "Video",
+   "one_liner": "Kling motion control re-casts the person in a filmed clip while keeping every move.",
+   "you_bring": "Your video + new character image",
+   "date": "2025-12-08",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/96a1011f-9711-49e6-927d-2e3e94c9df49",
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/posts/raphael-guilhem_you-can-now-photoshop-a-video-with-ai-here-ugcPost-7403933960013250560-WGZP/"
+   },
+   "image": "img/creative-photoshop-video.jpg",
+   "origin": "template",
+   "type": "Video",
+   "watch_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7403933960013250560?compact=1"
+  },
+  {
+   "id": "creative-fooh",
+   "title": "Fake out-of-home (FOOH)",
+   "keyword": "12 billboards + 2 videos",
+   "category": "Creative",
+   "output": "Photo + video",
+   "one_liner": "Your product on a giant city billboard, ready to animate into a scroll-stopping clip.",
+   "you_bring": "Product photo + city setting",
+   "date": "2025-12-01",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/014b14be-8608-411f-8cb9-e6b11ec81764",
+   "guide_url": "https://pletor-ai.notion.site/Pletor-billboard-campaign-2cac9eaadd0d80ca89b7f107978978b0",
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/creative-fooh.jpg",
+   "origin": "template",
+   "type": "Photo + video",
+   "watch_url": null
+  },
+  {
+   "id": "fashion-catalog-loop",
+   "title": "50+ catalog shots in one click",
+   "keyword": "Loop mode: whole catalog",
+   "category": "Fashion",
+   "output": "Photo",
+   "one_liner": "Loop mode runs the same shoot over every product, so a full catalog comes back in one run.",
+   "you_bring": "Folder of product packshots + model",
+   "date": "2025-11-20",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/e6df591f-6115-4d3e-a5fb-9d9910c8c833",
+   "guide_url": "https://pletor-ai.notion.site/50-fashion-shots-in-one-click-2b8c9eaadd0d80f4b460ee0086e2f6e9",
+   "source": {
+    "label": "Nano Influencer resources board",
+    "url": "https://www.figma.com/board/JCXTkHrEdFJjFLu00e6OMh/Nano-Influencer-RESSOURCES"
+   },
+   "image": "img/fashion-catalog-loop.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "beauty-glasses-photo",
+   "title": "Eyewear on model",
+   "keyword": "Glasses worn in editorial light",
+   "category": "Beauty & accessories",
+   "output": "Photo",
+   "one_liner": "Glasses from a product shot, worn by a model in an editorial setting.",
+   "you_bring": "Eyewear packshot",
+   "date": "2025-11-15",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/53b321b2-a0a5-40da-abe8-06f04cb94845",
+   "guide_url": "https://pletor-ai.notion.site/Glasses-pictures-with-AI-29cc9eaadd0d80ef9e6ddf4607e973b4",
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/beauty-glasses-photo.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "creative-infinite-product",
+   "title": "Infinite consumer-product campaign",
+   "keyword": "1 packshot → 8 environments",
+   "category": "Creative",
+   "output": "Photo",
+   "one_liner": "One packshot placed in eight different environments for a whole campaign.",
+   "you_bring": "Product packshot",
+   "date": "2025-11-04",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/f6ea4e33-d48e-4084-8bda-00562d4a2dfd",
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/posts/ferdinandterme_this-agent-is-magic-1-packshot-8-environments-ugcPost-7391455882053570561-UuqW/"
+   },
+   "image": null,
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "ugc-service-brand",
+   "title": "UGC video for a service brand",
+   "keyword": "Creator talks about your service",
+   "category": "UGC",
+   "output": "Video",
+   "one_liner": "A talking-head creator video explaining your service in their own words.",
+   "you_bring": "Service description + persona",
+   "date": "2025-11-01",
+   "date_kind": "estimate",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/5b3cbe2b-4424-4aa4-bcc9-9e15ff21d916",
+   "guide_url": "https://pletor-ai.notion.site/How-to-make-UGC-agents-with-Pletor-27cc9eaadd0d803586e7c4f3816520a7",
+   "source": {
+    "label": "Pletor template board 2026",
+    "url": "https://www.figma.com/board/m08DLt8ujoS6ZaG1Yuf0ca/WORKFLOW-TEMPLATE-LIST-2026"
+   },
+   "image": "img/ugc-service-brand.jpg",
+   "origin": "template",
+   "type": "Video",
+   "watch_url": null
+  },
+  {
+   "id": "furniture-infinite",
+   "title": "Infinite furniture campaign",
+   "keyword": "1 chair → endless settings",
+   "category": "Furniture",
+   "output": "Photo",
+   "one_liner": "Drops one piece into an endless series of rooms, landscapes and seasons.",
+   "you_bring": "Furniture packshot",
+   "date": "2025-10-29",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/d2e0ae0c-d60f-481f-9e44-2ee39c86533f",
+   "guide_url": "https://pletor-ai.notion.site/Make-your-furniture-campaign-infinite-with-Pletor-293c9eaadd0d804d868cd0c041354bc4",
+   "source": {
+    "label": "LinkedIn post · Raphaël Guilhem",
+    "url": "https://www.linkedin.com/posts/raphael-guilhem_youre-20-minutes-away-from-making-this-kind-ugcPost-7389448003272540160-ZhTI/"
+   },
+   "image": "img/furniture-infinite.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  },
+  {
+   "id": "furniture-campaign-generator",
+   "title": "Furniture campaign generator",
+   "keyword": "Reinvent a home campaign",
+   "category": "Furniture",
+   "output": "Photo",
+   "one_liner": "Rebuilds a full home-decor campaign around your own pieces and setting.",
+   "you_bring": "Furniture packshots + mood",
+   "date": "2025-10-21",
+   "date_kind": "post",
+   "generation": "old",
+   "flow_url": "https://app.pletor.ai/flow/b5e02403-4a49-4263-96c0-638fd87727f4",
+   "guide_url": null,
+   "source": {
+    "label": "LinkedIn post · Ferdinand Terme",
+    "url": "https://www.linkedin.com/posts/ferdinandterme_this-agent-reinvented-this-zara-home-campaign-ugcPost-7386372990764232704-0957/"
+   },
+   "image": "img/furniture-campaign-generator.jpg",
+   "origin": "template",
+   "type": "Photo",
+   "watch_url": null
+  }
+ ]
+}
